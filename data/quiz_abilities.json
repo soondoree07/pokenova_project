@@ -3164,7 +3164,8 @@
     "desc_lang": "ko",
     "pokemon": [
       "모래꿍",
-      "모래성이당"
+      "모래성이당",
+      "메가히드런"
     ],
     "ja": "みずがため",
     "desc_en": "Boosts the Defense stat sharply when the Pokémon is hit by a Water-type move.",
@@ -4746,5 +4747,18 @@
     ],
     "ja": "ほのおのたてがみ",
     "desc_en": "Boosts the power of the Pokémon's Fire-type moves by 50%."
+  },
+  {
+    "id": 315,
+    "ko": "특상",
+    "en": "special_order",
+    "desc": "배틀에 나올 때마다 특공이 1랭크 올라간다.",
+    "desc_lang": "ko",
+    "pokemon": [
+      "메가싸리용"
+    ],
+    "ja": "とくじょう",
+    "desc_en": "When the Pokémon enters a battle, its Sp. Atk stat is boosted by 1 stage.",
+    "desc_ja": "場に 出るたびに とくこうが 1段階 上がる。"
   }
 ]

@@ -1887,9 +1887,18 @@
     "desc_lang": "ko",
     "sprite": "sprites/items/bulba__choice_band.png",
     "category": "choice",
-    "in_champions": false,
-    "champions_category": null,
-    "ja": "こだわりハチマキ"
+    "in_champions": true,
+    "champions_category": "hold_item",
+    "ja": "こだわりハチマキ",
+    "champions_effect": {
+      "kind": "stat_boost",
+      "stats": [
+        "atk"
+      ],
+      "multiplier": 1.5,
+      "locks_move": true,
+      "note": "공격 ×1.5 / 기술 1가지만"
+    }
   },
   {
     "id": 198,
@@ -2713,9 +2722,13 @@
     "desc_lang": "ko",
     "sprite": "sprites/items/bulba__toxic_orb.png",
     "category": "bad-held-items",
-    "in_champions": false,
-    "champions_category": null,
-    "ja": "どくどくだま"
+    "in_champions": true,
+    "champions_category": "hold_item",
+    "ja": "どくどくだま",
+    "champions_effect": {
+      "kind": "none",
+      "note": "턴이 끝나면 맹독 상태가 된다"
+    }
   },
   {
     "id": 250,
@@ -2725,9 +2738,13 @@
     "desc_lang": "ko",
     "sprite": "sprites/items/bulba__flame_orb.png",
     "category": "bad-held-items",
-    "in_champions": false,
-    "champions_category": null,
-    "ja": "かえんだま"
+    "in_champions": true,
+    "champions_category": "hold_item",
+    "ja": "かえんだま",
+    "champions_effect": {
+      "kind": "none",
+      "note": "턴이 끝나면 화상 상태가 된다"
+    }
   },
   {
     "id": 251,
@@ -3074,9 +3091,18 @@
     "desc_lang": "ko",
     "sprite": "sprites/items/bulba__choice_specs.png",
     "category": "choice",
-    "in_champions": false,
-    "champions_category": null,
-    "ja": "こだわりメガネ"
+    "in_champions": true,
+    "champions_category": "hold_item",
+    "ja": "こだわりメガネ",
+    "champions_effect": {
+      "kind": "stat_boost",
+      "stats": [
+        "spa"
+      ],
+      "multiplier": 1.5,
+      "locks_move": true,
+      "note": "특공 ×1.5 / 기술 1가지만"
+    }
   },
   {
     "id": 275,
@@ -5327,9 +5353,13 @@
     "desc_lang": "ko",
     "sprite": "sprites/items/bulba__weakness_policy.png",
     "category": "held-items",
-    "in_champions": false,
-    "champions_category": null,
-    "ja": "じゃくてんほけん"
+    "in_champions": true,
+    "champions_category": "hold_item",
+    "ja": "じゃくてんほけん",
+    "champions_effect": {
+      "kind": "none",
+      "note": "효과가 굉장한 기술을 맞으면 공격 · 특공 +2랭크 (1회)"
+    }
   },
   {
     "id": 683,
@@ -5339,9 +5369,15 @@
     "desc_lang": "ko",
     "sprite": "sprites/items/bulba__assault_vest.png",
     "category": "held-items",
-    "in_champions": false,
-    "champions_category": null,
-    "ja": "とつげきチョッキ"
+    "in_champions": true,
+    "champions_category": "hold_item",
+    "ja": "とつげきチョッキ",
+    "champions_effect": {
+      "kind": "def_stat_boost",
+      "stat": "spd",
+      "multiplier": 1.5,
+      "note": "특방 ×1.5 / 변화 기술을 쓸 수 없음"
+    }
   },
   {
     "id": 684,
@@ -6114,9 +6150,12 @@
     "mega_ko": "메가라티아스",
     "mega_en": "latias_mega",
     "base_id": 380,
-    "in_champions": false,
-    "champions_category": null,
-    "ja": "ラティアスナイト"
+    "in_champions": true,
+    "champions_category": "mega_stone",
+    "ja": "ラティアスナイト",
+    "champions_effect": {
+      "kind": "mega_stone"
+    }
   },
   {
     "id": 761,
@@ -6129,9 +6168,12 @@
     "mega_ko": "메가라티오스",
     "mega_en": "latios_mega",
     "base_id": 381,
-    "in_champions": false,
-    "champions_category": null,
-    "ja": "ラティオスナイト"
+    "in_champions": true,
+    "champions_category": "mega_stone",
+    "ja": "ラティオスナイト",
+    "champions_effect": {
+      "kind": "mega_stone"
+    }
   },
   {
     "id": 765,
@@ -6836,9 +6878,13 @@
     "desc_lang": "ko",
     "sprite": "sprites/items/bulba__adrenaline_orb.png",
     "category": "held-items",
-    "in_champions": false,
-    "champions_category": null,
-    "ja": "ビビリだま"
+    "in_champions": true,
+    "champions_category": "hold_item",
+    "ja": "ビビリだま",
+    "champions_effect": {
+      "kind": "none",
+      "note": "위협을 받으면 스피드 +1랭크 (1회)"
+    }
   },
   {
     "id": 885,
@@ -8092,9 +8138,13 @@
     "desc_lang": "ko",
     "sprite": "sprites/items/bulba__mirror_herb.png",
     "category": "held-items",
-    "in_champions": false,
-    "champions_category": null,
-    "ja": "ものまねハーブ"
+    "in_champions": true,
+    "champions_category": "hold_item",
+    "ja": "ものまねハーブ",
+    "champions_effect": {
+      "kind": "none",
+      "note": "상대가 능력 랭크를 올리면 같이 올린다 (1회)"
+    }
   },
   {
     "id": 990,
@@ -8742,9 +8792,12 @@
     "mega_ko": "메가히드런",
     "mega_en": "heatran_mega",
     "base_id": 485,
-    "in_champions": false,
-    "champions_category": null,
-    "ja": "ヒードラナイト"
+    "in_champions": true,
+    "champions_category": "mega_stone",
+    "ja": "ヒードラナイト",
+    "champions_effect": {
+      "kind": "mega_stone"
+    }
   },
   {
     "id": 1027,
@@ -9062,9 +9115,12 @@
     "mega_ko": "메가싸리용",
     "mega_en": "tatsugiri_stretchy_mega",
     "base_id": 978,
-    "in_champions": false,
-    "champions_category": null,
-    "ja": "シャリタツナイト"
+    "in_champions": true,
+    "champions_category": "mega_stone",
+    "ja": "シャリタツナイト",
+    "champions_effect": {
+      "kind": "mega_stone"
+    }
   },
   {
     "id": 1044,

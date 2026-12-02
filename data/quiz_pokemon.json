@@ -15501,7 +15501,11 @@
           "강철"
         ],
         "abilities": [
-          "?"
+          {
+            "ko": "꾸덕꾸덕굳기",
+            "en": "water_compaction",
+            "hidden": false
+          }
         ]
       }
     ],
@@ -30959,7 +30963,11 @@
           "물"
         ],
         "abilities": [
-          "?"
+          {
+            "ko": "특상",
+            "en": "special_order",
+            "hidden": false
+          }
         ]
       }
     ],

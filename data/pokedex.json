@@ -11597,7 +11597,7 @@
       }
     ],
     "forms": [],
-    "inChampions": false,
+    "inChampions": true,
     "shinySprite": "/sprites/pokemon/master__sprites__pokemon__other__official-artwork__shiny__326.png"
   },
   {
@@ -11699,7 +11699,7 @@
       }
     ],
     "forms": [],
-    "inChampions": false,
+    "inChampions": true,
     "shinySprite": "/sprites/pokemon/master__sprites__pokemon__other__official-artwork__shiny__330.png"
   },
   {
@@ -11847,7 +11847,7 @@
       }
     ],
     "forms": [],
-    "inChampions": false,
+    "inChampions": true,
     "shinySprite": "/sprites/pokemon/master__sprites__pokemon__other__official-artwork__shiny__335.png"
   },
   {
@@ -11872,7 +11872,7 @@
       }
     ],
     "forms": [],
-    "inChampions": false,
+    "inChampions": true,
     "shinySprite": "/sprites/pokemon/master__sprites__pokemon__other__official-artwork__shiny__336.png"
   },
   {
@@ -12343,7 +12343,7 @@
       }
     ],
     "forms": [],
-    "inChampions": false,
+    "inChampions": true,
     "shinySprite": "/sprites/pokemon/master__sprites__pokemon__other__official-artwork__shiny__352.png"
   },
   {
@@ -13158,7 +13158,7 @@
       }
     ],
     "forms": [],
-    "inChampions": false,
+    "inChampions": true,
     "shinySprite": "/sprites/pokemon/master__sprites__pokemon__other__official-artwork__shiny__377.png"
   },
   {
@@ -13183,7 +13183,7 @@
       }
     ],
     "forms": [],
-    "inChampions": false,
+    "inChampions": true,
     "shinySprite": "/sprites/pokemon/master__sprites__pokemon__other__official-artwork__shiny__378.png"
   },
   {
@@ -13208,7 +13208,7 @@
       }
     ],
     "forms": [],
-    "inChampions": false,
+    "inChampions": true,
     "shinySprite": "/sprites/pokemon/master__sprites__pokemon__other__official-artwork__shiny__379.png"
   },
   {
@@ -13245,11 +13245,11 @@
             "hidden": false
           }
         ],
-        "inChampions": false,
+        "inChampions": true,
         "shinySprite": "/sprites/pokemon/master__sprites__pokemon__other__official-artwork__shiny__10062.png"
       }
     ],
-    "inChampions": false,
+    "inChampions": true,
     "shinySprite": "/sprites/pokemon/master__sprites__pokemon__other__official-artwork__shiny__380.png"
   },
   {
@@ -13286,11 +13286,11 @@
             "hidden": false
           }
         ],
-        "inChampions": false,
+        "inChampions": true,
         "shinySprite": "/sprites/pokemon/master__sprites__pokemon__other__official-artwork__shiny__10063.png"
       }
     ],
-    "inChampions": false,
+    "inChampions": true,
     "shinySprite": "/sprites/pokemon/master__sprites__pokemon__other__official-artwork__shiny__381.png"
   },
   {
@@ -16203,7 +16203,7 @@
       }
     ],
     "forms": [],
-    "inChampions": false,
+    "inChampions": true,
     "shinySprite": "/sprites/pokemon/master__sprites__pokemon__other__official-artwork__shiny__474.png"
   },
   {
@@ -16671,13 +16671,17 @@
           "강철"
         ],
         "abilities": [
-          "?"
+          {
+            "ko": "꾸덕꾸덕굳기",
+            "en": "water_compaction",
+            "hidden": false
+          }
         ],
-        "inChampions": false,
+        "inChampions": true,
         "shinySprite": "/sprites/pokemon/master__sprites__pokemon__other__official-artwork__shiny__10311.png"
       }
     ],
-    "inChampions": false,
+    "inChampions": true,
     "shinySprite": "/sprites/pokemon/master__sprites__pokemon__other__official-artwork__shiny__485.png"
   },
   {
@@ -16697,7 +16701,7 @@
       }
     ],
     "forms": [],
-    "inChampions": false,
+    "inChampions": true,
     "shinySprite": "/sprites/pokemon/master__sprites__pokemon__other__official-artwork__shiny__486.png"
   },
   {
@@ -21172,7 +21176,7 @@
       }
     ],
     "forms": [],
-    "inChampions": false,
+    "inChampions": true,
     "shinySprite": "/sprites/pokemon/master__sprites__pokemon__other__official-artwork__shiny__615.png"
   },
   {
@@ -21898,7 +21902,7 @@
       }
     ],
     "forms": [],
-    "inChampions": false,
+    "inChampions": true,
     "shinySprite": "/sprites/pokemon/master__sprites__pokemon__other__official-artwork__shiny__638.png"
   },
   {
@@ -21919,7 +21923,7 @@
       }
     ],
     "forms": [],
-    "inChampions": false,
+    "inChampions": true,
     "shinySprite": "/sprites/pokemon/master__sprites__pokemon__other__official-artwork__shiny__639.png"
   },
   {
@@ -21940,7 +21944,7 @@
       }
     ],
     "forms": [],
-    "inChampions": false,
+    "inChampions": true,
     "shinySprite": "/sprites/pokemon/master__sprites__pokemon__other__official-artwork__shiny__640.png"
   },
   {
@@ -30569,7 +30573,7 @@
       }
     ],
     "forms": [],
-    "inChampions": false,
+    "inChampions": true,
     "shinySprite": "/sprites/pokemon/master__sprites__pokemon__other__official-artwork__shiny__894.png"
   },
   {
@@ -30589,7 +30593,7 @@
       }
     ],
     "forms": [],
-    "inChampions": false,
+    "inChampions": true,
     "shinySprite": "/sprites/pokemon/master__sprites__pokemon__other__official-artwork__shiny__895.png"
   },
   {
@@ -32209,7 +32213,7 @@
       }
     ],
     "forms": [],
-    "inChampions": false,
+    "inChampions": true,
     "shinySprite": "/sprites/pokemon/master__sprites__pokemon__other__official-artwork__shiny__945.png"
   },
   {
@@ -33042,7 +33046,7 @@
       }
     ],
     "forms": [],
-    "inChampions": false,
+    "inChampions": true,
     "shinySprite": "/sprites/pokemon/master__sprites__pokemon__other__official-artwork__shiny__973.png"
   },
   {
@@ -33158,7 +33162,7 @@
       }
     ],
     "forms": [],
-    "inChampions": false,
+    "inChampions": true,
     "shinySprite": "/sprites/pokemon/master__sprites__pokemon__other__official-artwork__shiny__977.png"
   },
   {
@@ -33205,7 +33209,7 @@
             "hidden": true
           }
         ],
-        "inChampions": false,
+        "inChampions": true,
         "shinySprite": "/sprites/pokemon/master__sprites__pokemon__other__official-artwork__shiny__978.png"
       },
       {
@@ -33229,7 +33233,7 @@
             "hidden": true
           }
         ],
-        "inChampions": false,
+        "inChampions": true,
         "shinySprite": "/sprites/pokemon/master__sprites__pokemon__other__official-artwork__shiny__10258.png"
       },
       {
@@ -33253,7 +33257,7 @@
             "hidden": true
           }
         ],
-        "inChampions": false,
+        "inChampions": true,
         "shinySprite": "/sprites/pokemon/master__sprites__pokemon__other__official-artwork__shiny__10259.png"
       },
       {
@@ -33266,13 +33270,17 @@
           "물"
         ],
         "abilities": [
-          "?"
+          {
+            "ko": "특상",
+            "en": "special_order",
+            "hidden": false
+          }
         ],
-        "inChampions": false,
+        "inChampions": true,
         "shinySprite": "/sprites/pokemon/master__sprites__pokemon__other__official-artwork__shiny__10324.png"
       }
     ],
-    "inChampions": false,
+    "inChampions": true,
     "shinySprite": "/sprites/pokemon/master__sprites__pokemon__other__official-artwork__shiny__978.png"
   },
   {
