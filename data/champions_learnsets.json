@@ -26015,6 +26015,908 @@
     ]
   },
   {
+    "id": 326,
+    "ko": "피그킹",
+    "en": "grumpig",
+    "moves": [
+      {
+        "en": "teeter_dance",
+        "ko": "흔들흔들댄스",
+        "method": "level-up",
+        "level": 0
+      },
+      {
+        "en": "belch",
+        "ko": "트림",
+        "method": "level-up",
+        "level": 1
+      },
+      {
+        "en": "psych_up",
+        "ko": "자기암시",
+        "method": "level-up",
+        "level": 18
+      },
+      {
+        "en": "confuse_ray",
+        "ko": "이상한빛",
+        "method": "level-up",
+        "level": 22
+      },
+      {
+        "en": "zen_headbutt",
+        "ko": "사념의박치기",
+        "method": "level-up",
+        "level": 26
+      },
+      {
+        "en": "power_gem",
+        "ko": "파워젬",
+        "method": "level-up",
+        "level": 29
+      },
+      {
+        "en": "rest",
+        "ko": "잠자기",
+        "method": "level-up",
+        "level": 35
+      },
+      {
+        "en": "snore",
+        "ko": "코골기",
+        "method": "level-up",
+        "level": 35
+      },
+      {
+        "en": "psyshock",
+        "ko": "사이코쇼크",
+        "method": "level-up",
+        "level": 42
+      },
+      {
+        "en": "payback",
+        "ko": "보복",
+        "method": "level-up",
+        "level": 46
+      },
+      {
+        "en": "psychic",
+        "ko": "사이코키네시스",
+        "method": "level-up",
+        "level": 52
+      },
+      {
+        "en": "bounce",
+        "ko": "뛰어오르기",
+        "method": "level-up",
+        "level": 60
+      },
+      {
+        "en": "fire_punch",
+        "ko": "불꽃펀치",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "ice_punch",
+        "ko": "냉동펀치",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "thunder_punch",
+        "ko": "번개펀치",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "body_slam",
+        "ko": "누르기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "hyper_beam",
+        "ko": "파괴광선",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "low_kick",
+        "ko": "안다리걸기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "thunder_wave",
+        "ko": "전기자석파",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "dig",
+        "ko": "구멍파기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "night_shade",
+        "ko": "나이트헤드",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "light_screen",
+        "ko": "빛의장막",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "reflect",
+        "ko": "리플렉터",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "swift",
+        "ko": "스피드스타",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "amnesia",
+        "ko": "망각술",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "substitute",
+        "ko": "대타출동",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "thief",
+        "ko": "도둑질",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "protect",
+        "ko": "방어",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "mud_slap",
+        "ko": "진흙뿌리기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "icy_wind",
+        "ko": "얼어붙은바람",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "endure",
+        "ko": "버티기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "sleep_talk",
+        "ko": "잠꼬대",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "encore",
+        "ko": "앙코르",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "rain_dance",
+        "ko": "비바라기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "sunny_day",
+        "ko": "쾌청",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "shadow_ball",
+        "ko": "섀도볼",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "future_sight",
+        "ko": "미래예지",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "uproar",
+        "ko": "소란피기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "facade",
+        "ko": "객기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "focus_punch",
+        "ko": "힘껏펀치",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "taunt",
+        "ko": "도발",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "helping_hand",
+        "ko": "도우미",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "trick",
+        "ko": "트릭",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "brick_break",
+        "ko": "깨트리기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "endeavor",
+        "ko": "죽기살기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "skill_swap",
+        "ko": "스킬스왑",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "imprison",
+        "ko": "봉인",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "hyper_voice",
+        "ko": "하이퍼보이스",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "mud_shot",
+        "ko": "머드샷",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "calm_mind",
+        "ko": "명상",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "fling",
+        "ko": "내던지기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "seed_bomb",
+        "ko": "씨폭탄",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "drain_punch",
+        "ko": "드레인펀치",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "focus_blast",
+        "ko": "기합구슬",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "energy_ball",
+        "ko": "에너지볼",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "earth_power",
+        "ko": "대지의힘",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "giga_impact",
+        "ko": "기가임팩트",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "nasty_plot",
+        "ko": "나쁜음모",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "flash_cannon",
+        "ko": "러스터캐논",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "trick_room",
+        "ko": "트릭룸",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "grass_knot",
+        "ko": "풀묶기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "charge_beam",
+        "ko": "차지빔",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "low_sweep",
+        "ko": "로킥",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "stored_power",
+        "ko": "어시스트파워",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "bulldoze",
+        "ko": "땅고르기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "snarl",
+        "ko": "바크아웃",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "dazzling_gleam",
+        "ko": "매지컬샤인",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "psychic_terrain",
+        "ko": "사이코필드",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "lunge",
+        "ko": "덤벼들기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "stomping_tantrum",
+        "ko": "분함의발구르기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "body_press",
+        "ko": "바디프레스",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "expanding_force",
+        "ko": "와이드포스",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "tera_blast",
+        "ko": "테라버스트",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "snowscape",
+        "ko": "설경",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "trailblaze",
+        "ko": "개척하기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "chilling_water",
+        "ko": "찬물끼얹기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "psychic_noise",
+        "ko": "사이코노이즈",
+        "method": "machine",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "id": 330,
+    "ko": "플라이곤",
+    "en": "flygon",
+    "moves": [
+      {
+        "en": "dragon_claw",
+        "ko": "드래곤클로",
+        "method": "level-up",
+        "level": 0
+      },
+      {
+        "en": "bulldoze",
+        "ko": "땅고르기",
+        "method": "level-up",
+        "level": 1
+      },
+      {
+        "en": "mud_slap",
+        "ko": "진흙뿌리기",
+        "method": "level-up",
+        "level": 12
+      },
+      {
+        "en": "sand_tomb",
+        "ko": "모래지옥",
+        "method": "level-up",
+        "level": 16
+      },
+      {
+        "en": "dragon_tail",
+        "ko": "드래곤테일",
+        "method": "level-up",
+        "level": 20
+      },
+      {
+        "en": "screech",
+        "ko": "싫은소리",
+        "method": "level-up",
+        "level": 24
+      },
+      {
+        "en": "bug_buzz",
+        "ko": "벌레의야단법석",
+        "method": "level-up",
+        "level": 28
+      },
+      {
+        "en": "sandstorm",
+        "ko": "모래바람",
+        "method": "level-up",
+        "level": 32
+      },
+      {
+        "en": "earth_power",
+        "ko": "대지의힘",
+        "method": "level-up",
+        "level": 38
+      },
+      {
+        "en": "earthquake",
+        "ko": "지진",
+        "method": "level-up",
+        "level": 44
+      },
+      {
+        "en": "uproar",
+        "ko": "소란피기",
+        "method": "level-up",
+        "level": 52
+      },
+      {
+        "en": "dragon_rush",
+        "ko": "드래곤다이브",
+        "method": "level-up",
+        "level": 60
+      },
+      {
+        "en": "boomburst",
+        "ko": "폭음파",
+        "method": "level-up",
+        "level": 68
+      },
+      {
+        "en": "fire_punch",
+        "ko": "불꽃펀치",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "thunder_punch",
+        "ko": "번개펀치",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "fly",
+        "ko": "공중날기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "body_slam",
+        "ko": "누르기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "double_edge",
+        "ko": "이판사판태클",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "flamethrower",
+        "ko": "화염방사",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "hyper_beam",
+        "ko": "파괴광선",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "solar_beam",
+        "ko": "솔라빔",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "fire_spin",
+        "ko": "회오리불꽃",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "agility",
+        "ko": "고속이동",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "fire_blast",
+        "ko": "불대문자",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "swift",
+        "ko": "스피드스타",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "rest",
+        "ko": "잠자기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "rock_slide",
+        "ko": "스톤샤워",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "substitute",
+        "ko": "대타출동",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "protect",
+        "ko": "방어",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "outrage",
+        "ko": "역린",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "giga_drain",
+        "ko": "기가드레인",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "endure",
+        "ko": "버티기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "sleep_talk",
+        "ko": "잠꼬대",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "sunny_day",
+        "ko": "쾌청",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "heat_wave",
+        "ko": "열풍",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "facade",
+        "ko": "객기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "helping_hand",
+        "ko": "도우미",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "air_cutter",
+        "ko": "에어커터",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "rock_tomb",
+        "ko": "암석봉인",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "aerial_ace",
+        "ko": "제비반환",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "mud_shot",
+        "ko": "머드샷",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "tailwind",
+        "ko": "순풍",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "u_turn",
+        "ko": "유턴",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "air_slash",
+        "ko": "에어슬래시",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "dragon_pulse",
+        "ko": "용의파동",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "vacuum_wave",
+        "ko": "진공파",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "giga_impact",
+        "ko": "기가임팩트",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "draco_meteor",
+        "ko": "용성군",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "stone_edge",
+        "ko": "스톤에지",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "stealth_rock",
+        "ko": "스텔스록",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "struggle_bug",
+        "ko": "벌레의저항",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "throat_chop",
+        "ko": "지옥찌르기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "breaking_swipe",
+        "ko": "와이드브레이커",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "scale_shot",
+        "ko": "스케일샷",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "dual_wingbeat",
+        "ko": "더블윙",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "scorching_sands",
+        "ko": "열사의대지",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "tera_blast",
+        "ko": "테라버스트",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "dragon_cheer",
+        "ko": "드래곤옐",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "alluring_voice",
+        "ko": "매혹의보이스",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "psychic_noise",
+        "ko": "사이코노이즈",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "bite",
+        "ko": "물기",
+        "method": "egg",
+        "level": 0
+      },
+      {
+        "en": "fissure",
+        "ko": "땅가르기",
+        "method": "egg",
+        "level": 0
+      },
+      {
+        "en": "dig",
+        "ko": "구멍파기",
+        "method": "egg",
+        "level": 0
+      },
+      {
+        "en": "quick_attack",
+        "ko": "전광석화",
+        "method": "egg",
+        "level": 0
+      },
+      {
+        "en": "flail",
+        "ko": "바둥바둥",
+        "method": "egg",
+        "level": 0
+      },
+      {
+        "en": "crunch",
+        "ko": "깨물어부수기",
+        "method": "egg",
+        "level": 0
+      },
+      {
+        "en": "superpower",
+        "ko": "엄청난힘",
+        "method": "egg",
+        "level": 0
+      },
+      {
+        "en": "dragon_dance",
+        "ko": "용의춤",
+        "method": "egg",
+        "level": 0
+      },
+      {
+        "en": "feint",
+        "ko": "페인트",
+        "method": "egg",
+        "level": 0
+      },
+      {
+        "en": "bug_bite",
+        "ko": "벌레먹기",
+        "method": "egg",
+        "level": 0
+      },
+      {
+        "en": "first_impression",
+        "ko": "만나자마자",
+        "method": "egg",
+        "level": 0
+      }
+    ]
+  },
+  {
     "id": 334,
     "ko": "파비코리",
     "en": "altaria",
@@ -26413,6 +27315,890 @@
         "en": "wonder_room",
         "ko": "원더룸",
         "method": "machine",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "id": 335,
+    "ko": "쟝고",
+    "en": "zangoose",
+    "moves": [
+      {
+        "en": "quick_attack",
+        "ko": "전광석화",
+        "method": "level-up",
+        "level": 5
+      },
+      {
+        "en": "hone_claws",
+        "ko": "손톱갈기",
+        "method": "level-up",
+        "level": 15
+      },
+      {
+        "en": "power_trip",
+        "ko": "기어오르기",
+        "method": "level-up",
+        "level": 22
+      },
+      {
+        "en": "crush_claw",
+        "ko": "브레이크클로",
+        "method": "level-up",
+        "level": 26
+      },
+      {
+        "en": "switcheroo",
+        "ko": "바꿔치기",
+        "method": "level-up",
+        "level": 33
+      },
+      {
+        "en": "detect",
+        "ko": "판별",
+        "method": "level-up",
+        "level": 36
+      },
+      {
+        "en": "x_scissor",
+        "ko": "시저크로스",
+        "method": "level-up",
+        "level": 40
+      },
+      {
+        "en": "taunt",
+        "ko": "도발",
+        "method": "level-up",
+        "level": 43
+      },
+      {
+        "en": "swords_dance",
+        "ko": "칼춤",
+        "method": "level-up",
+        "level": 47
+      },
+      {
+        "en": "close_combat",
+        "ko": "인파이트",
+        "method": "level-up",
+        "level": 50
+      },
+      {
+        "en": "fire_punch",
+        "ko": "불꽃펀치",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "ice_punch",
+        "ko": "냉동펀치",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "thunder_punch",
+        "ko": "번개펀치",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "body_slam",
+        "ko": "누르기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "double_edge",
+        "ko": "이판사판태클",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "roar",
+        "ko": "울부짖기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "flamethrower",
+        "ko": "화염방사",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "surf",
+        "ko": "파도타기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "ice_beam",
+        "ko": "냉동빔",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "blizzard",
+        "ko": "눈보라",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "hyper_beam",
+        "ko": "파괴광선",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "low_kick",
+        "ko": "안다리걸기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "solar_beam",
+        "ko": "솔라빔",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "thunderbolt",
+        "ko": "10만볼트",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "thunder_wave",
+        "ko": "전기자석파",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "thunder",
+        "ko": "번개",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "dig",
+        "ko": "구멍파기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "agility",
+        "ko": "고속이동",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "fire_blast",
+        "ko": "불대문자",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "swift",
+        "ko": "스피드스타",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "rest",
+        "ko": "잠자기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "rock_slide",
+        "ko": "스톤샤워",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "substitute",
+        "ko": "대타출동",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "thief",
+        "ko": "도둑질",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "reversal",
+        "ko": "기사회생",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "protect",
+        "ko": "방어",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "icy_wind",
+        "ko": "얼어붙은바람",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "endure",
+        "ko": "버티기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "sleep_talk",
+        "ko": "잠꼬대",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "baton_pass",
+        "ko": "배턴터치",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "rain_dance",
+        "ko": "비바라기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "sunny_day",
+        "ko": "쾌청",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "shadow_ball",
+        "ko": "섀도볼",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "facade",
+        "ko": "객기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "focus_punch",
+        "ko": "힘껏펀치",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "helping_hand",
+        "ko": "도우미",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "brick_break",
+        "ko": "깨트리기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "knock_off",
+        "ko": "탁쳐서떨구기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "endeavor",
+        "ko": "죽기살기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "rock_tomb",
+        "ko": "암석봉인",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "aerial_ace",
+        "ko": "제비반환",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "fling",
+        "ko": "내던지기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "aura_sphere",
+        "ko": "파동탄",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "poison_jab",
+        "ko": "독찌르기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "seed_bomb",
+        "ko": "씨폭탄",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "focus_blast",
+        "ko": "기합구슬",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "giga_impact",
+        "ko": "기가임팩트",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "shadow_claw",
+        "ko": "섀도클로",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "zen_headbutt",
+        "ko": "사념의박치기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "gunk_shot",
+        "ko": "더스트슈트",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "grass_knot",
+        "ko": "풀묶기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "low_sweep",
+        "ko": "로킥",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "throat_chop",
+        "ko": "지옥찌르기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "tera_blast",
+        "ko": "테라버스트",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "upper_hand",
+        "ko": "기선제압",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "disable",
+        "ko": "사슬묶기",
+        "method": "egg",
+        "level": 0
+      },
+      {
+        "en": "counter",
+        "ko": "카운터",
+        "method": "egg",
+        "level": 0
+      },
+      {
+        "en": "curse",
+        "ko": "저주",
+        "method": "egg",
+        "level": 0
+      },
+      {
+        "en": "flail",
+        "ko": "바둥바둥",
+        "method": "egg",
+        "level": 0
+      },
+      {
+        "en": "belly_drum",
+        "ko": "배북",
+        "method": "egg",
+        "level": 0
+      },
+      {
+        "en": "feint",
+        "ko": "페인트",
+        "method": "egg",
+        "level": 0
+      },
+      {
+        "en": "night_slash",
+        "ko": "깜짝베기",
+        "method": "egg",
+        "level": 0
+      },
+      {
+        "en": "double_hit",
+        "ko": "더블어택",
+        "method": "egg",
+        "level": 0
+      },
+      {
+        "en": "quick_guard",
+        "ko": "패스트가드",
+        "method": "egg",
+        "level": 0
+      },
+      {
+        "en": "final_gambit",
+        "ko": "목숨걸기",
+        "method": "egg",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "id": 336,
+    "ko": "세비퍼",
+    "en": "seviper",
+    "moves": [
+      {
+        "en": "wrap",
+        "ko": "김밥말이",
+        "method": "level-up",
+        "level": 1
+      },
+      {
+        "en": "swagger",
+        "ko": "뽐내기",
+        "method": "level-up",
+        "level": 1
+      },
+      {
+        "en": "bite",
+        "ko": "물기",
+        "method": "level-up",
+        "level": 4
+      },
+      {
+        "en": "feint",
+        "ko": "페인트",
+        "method": "level-up",
+        "level": 11
+      },
+      {
+        "en": "screech",
+        "ko": "싫은소리",
+        "method": "level-up",
+        "level": 14
+      },
+      {
+        "en": "glare",
+        "ko": "뱀눈초리",
+        "method": "level-up",
+        "level": 19
+      },
+      {
+        "en": "poison_fang",
+        "ko": "맹독엄니",
+        "method": "level-up",
+        "level": 21
+      },
+      {
+        "en": "venoshock",
+        "ko": "베놈쇼크",
+        "method": "level-up",
+        "level": 24
+      },
+      {
+        "en": "gastro_acid",
+        "ko": "위액",
+        "method": "level-up",
+        "level": 29
+      },
+      {
+        "en": "poison_jab",
+        "ko": "독찌르기",
+        "method": "level-up",
+        "level": 31
+      },
+      {
+        "en": "haze",
+        "ko": "흑안개",
+        "method": "level-up",
+        "level": 34
+      },
+      {
+        "en": "crunch",
+        "ko": "깨물어부수기",
+        "method": "level-up",
+        "level": 39
+      },
+      {
+        "en": "belch",
+        "ko": "트림",
+        "method": "level-up",
+        "level": 41
+      },
+      {
+        "en": "coil",
+        "ko": "똬리틀기",
+        "method": "level-up",
+        "level": 44
+      },
+      {
+        "en": "sludge_bomb",
+        "ko": "오물폭탄",
+        "method": "level-up",
+        "level": 46
+      },
+      {
+        "en": "swords_dance",
+        "ko": "칼춤",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "double_edge",
+        "ko": "이판사판태클",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "flamethrower",
+        "ko": "화염방사",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "hyper_beam",
+        "ko": "파괴광선",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "earthquake",
+        "ko": "지진",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "dig",
+        "ko": "구멍파기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "toxic",
+        "ko": "맹독",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "rest",
+        "ko": "잠자기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "substitute",
+        "ko": "대타출동",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "thief",
+        "ko": "도둑질",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "curse",
+        "ko": "저주",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "reversal",
+        "ko": "기사회생",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "protect",
+        "ko": "방어",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "giga_drain",
+        "ko": "기가드레인",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "endure",
+        "ko": "버티기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "sleep_talk",
+        "ko": "잠꼬대",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "rain_dance",
+        "ko": "비바라기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "sunny_day",
+        "ko": "쾌청",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "facade",
+        "ko": "객기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "taunt",
+        "ko": "도발",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "helping_hand",
+        "ko": "도우미",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "brick_break",
+        "ko": "깨트리기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "knock_off",
+        "ko": "탁쳐서떨구기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "endeavor",
+        "ko": "죽기살기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "dark_pulse",
+        "ko": "악의파동",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "seed_bomb",
+        "ko": "씨폭탄",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "x_scissor",
+        "ko": "시저크로스",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "giga_impact",
+        "ko": "기가임팩트",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "thunder_fang",
+        "ko": "번개엄니",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "ice_fang",
+        "ko": "얼음엄니",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "fire_fang",
+        "ko": "불꽃엄니",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "zen_headbutt",
+        "ko": "사념의박치기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "gunk_shot",
+        "ko": "더스트슈트",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "iron_head",
+        "ko": "아이언헤드",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "sludge_wave",
+        "ko": "오물웨이브",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "acid_spray",
+        "ko": "애시드봄",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "bulldoze",
+        "ko": "땅고르기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "snarl",
+        "ko": "바크아웃",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "throat_chop",
+        "ko": "지옥찌르기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "psychic_fangs",
+        "ko": "사이코팽",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "breaking_swipe",
+        "ko": "와이드브레이커",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "skitter_smack",
+        "ko": "엄습하는일격",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "lash_out",
+        "ko": "분풀이",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "tera_blast",
+        "ko": "테라버스트",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "pounce",
+        "ko": "달려들기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "trailblaze",
+        "ko": "개척하기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "body_slam",
+        "ko": "누르기",
+        "method": "egg",
+        "level": 0
+      },
+      {
+        "en": "scary_face",
+        "ko": "겁나는얼굴",
+        "method": "egg",
+        "level": 0
+      },
+      {
+        "en": "stockpile",
+        "ko": "비축하기",
+        "method": "egg",
+        "level": 0
+      },
+      {
+        "en": "spit_up",
+        "ko": "토해내기",
+        "method": "egg",
+        "level": 0
+      },
+      {
+        "en": "swallow",
+        "ko": "꿀꺽",
+        "method": "egg",
+        "level": 0
+      },
+      {
+        "en": "assurance",
+        "ko": "승부굳히기",
+        "method": "egg",
+        "level": 0
+      },
+      {
+        "en": "night_slash",
+        "ko": "깜짝베기",
+        "method": "egg",
+        "level": 0
+      },
+      {
+        "en": "switcheroo",
+        "ko": "바꿔치기",
+        "method": "egg",
+        "level": 0
+      },
+      {
+        "en": "final_gambit",
+        "ko": "목숨걸기",
+        "method": "egg",
         "level": 0
       }
     ]
@@ -27081,6 +28867,397 @@
         "en": "snowscape",
         "ko": "설경",
         "method": "machine",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "id": 352,
+    "ko": "켈리몬",
+    "en": "kecleon",
+    "moves": [
+      {
+        "en": "thief",
+        "ko": "도둑질",
+        "method": "level-up",
+        "level": 1
+      },
+      {
+        "en": "bind",
+        "ko": "조이기",
+        "method": "level-up",
+        "level": 4
+      },
+      {
+        "en": "shadow_sneak",
+        "ko": "야습",
+        "method": "level-up",
+        "level": 7
+      },
+      {
+        "en": "feint",
+        "ko": "페인트",
+        "method": "level-up",
+        "level": 10
+      },
+      {
+        "en": "ancient_power",
+        "ko": "원시의힘",
+        "method": "level-up",
+        "level": 21
+      },
+      {
+        "en": "shadow_claw",
+        "ko": "섀도클로",
+        "method": "level-up",
+        "level": 33
+      },
+      {
+        "en": "screech",
+        "ko": "싫은소리",
+        "method": "level-up",
+        "level": 38
+      },
+      {
+        "en": "substitute",
+        "ko": "대타출동",
+        "method": "level-up",
+        "level": 42
+      },
+      {
+        "en": "sucker_punch",
+        "ko": "기습",
+        "method": "level-up",
+        "level": 46
+      },
+      {
+        "en": "flamethrower",
+        "ko": "화염방사",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "ice_beam",
+        "ko": "냉동빔",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "blizzard",
+        "ko": "눈보라",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "solar_beam",
+        "ko": "솔라빔",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "thunderbolt",
+        "ko": "10만볼트",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "thunder_wave",
+        "ko": "전기자석파",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "thunder",
+        "ko": "번개",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "toxic",
+        "ko": "맹독",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "double_team",
+        "ko": "그림자분신",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "fire_blast",
+        "ko": "불대문자",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "rest",
+        "ko": "잠자기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "rock_slide",
+        "ko": "스톤샤워",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "protect",
+        "ko": "방어",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "swagger",
+        "ko": "뽐내기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "attract",
+        "ko": "헤롱헤롱",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "sleep_talk",
+        "ko": "잠꼬대",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "rain_dance",
+        "ko": "비바라기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "sunny_day",
+        "ko": "쾌청",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "psych_up",
+        "ko": "자기암시",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "shadow_ball",
+        "ko": "섀도볼",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "facade",
+        "ko": "객기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "brick_break",
+        "ko": "깨트리기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "rock_tomb",
+        "ko": "암석봉인",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "aerial_ace",
+        "ko": "제비반환",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "fling",
+        "ko": "내던지기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "trick_room",
+        "ko": "트릭룸",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "grass_knot",
+        "ko": "풀묶기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "charge_beam",
+        "ko": "차지빔",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "round",
+        "ko": "돌림노래",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "work_up",
+        "ko": "분발",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "disable",
+        "ko": "사슬묶기",
+        "method": "egg",
+        "level": 0
+      },
+      {
+        "en": "recover",
+        "ko": "HP회복",
+        "method": "egg",
+        "level": 0
+      },
+      {
+        "en": "fake_out",
+        "ko": "속이기",
+        "method": "egg",
+        "level": 0
+      },
+      {
+        "en": "trick",
+        "ko": "트릭",
+        "method": "egg",
+        "level": 0
+      },
+      {
+        "en": "skill_swap",
+        "ko": "스킬스왑",
+        "method": "egg",
+        "level": 0
+      },
+      {
+        "en": "nasty_plot",
+        "ko": "나쁜음모",
+        "method": "egg",
+        "level": 0
+      },
+      {
+        "en": "foul_play",
+        "ko": "속임수",
+        "method": "egg",
+        "level": 0
+      },
+      {
+        "en": "fire_punch",
+        "ko": "불꽃펀치",
+        "method": "tutor",
+        "level": 0
+      },
+      {
+        "en": "ice_punch",
+        "ko": "냉동펀치",
+        "method": "tutor",
+        "level": 0
+      },
+      {
+        "en": "thunder_punch",
+        "ko": "번개펀치",
+        "method": "tutor",
+        "level": 0
+      },
+      {
+        "en": "low_kick",
+        "ko": "안다리걸기",
+        "method": "tutor",
+        "level": 0
+      },
+      {
+        "en": "snore",
+        "ko": "코골기",
+        "method": "tutor",
+        "level": 0
+      },
+      {
+        "en": "icy_wind",
+        "ko": "얼어붙은바람",
+        "method": "tutor",
+        "level": 0
+      },
+      {
+        "en": "iron_tail",
+        "ko": "아이언테일",
+        "method": "tutor",
+        "level": 0
+      },
+      {
+        "en": "focus_punch",
+        "ko": "힘껏펀치",
+        "method": "tutor",
+        "level": 0
+      },
+      {
+        "en": "role_play",
+        "ko": "역할",
+        "method": "tutor",
+        "level": 0
+      },
+      {
+        "en": "recycle",
+        "ko": "리사이클",
+        "method": "tutor",
+        "level": 0
+      },
+      {
+        "en": "knock_off",
+        "ko": "탁쳐서떨구기",
+        "method": "tutor",
+        "level": 0
+      },
+      {
+        "en": "water_pulse",
+        "ko": "물의파동",
+        "method": "tutor",
+        "level": 0
+      },
+      {
+        "en": "last_resort",
+        "ko": "비장의무기",
+        "method": "tutor",
+        "level": 0
+      },
+      {
+        "en": "aqua_tail",
+        "ko": "아쿠아테일",
+        "method": "tutor",
+        "level": 0
+      },
+      {
+        "en": "drain_punch",
+        "ko": "드레인펀치",
+        "method": "tutor",
+        "level": 0
+      },
+      {
+        "en": "stealth_rock",
+        "ko": "스텔스록",
+        "method": "tutor",
+        "level": 0
+      },
+      {
+        "en": "wonder_room",
+        "ko": "원더룸",
+        "method": "tutor",
+        "level": 0
+      },
+      {
+        "en": "after_you",
+        "ko": "당신먼저",
+        "method": "tutor",
         "level": 0
       }
     ]
@@ -29426,6 +31603,1805 @@
       {
         "en": "focus_punch",
         "ko": "힘껏펀치",
+        "method": "machine",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "id": 377,
+    "ko": "레지락",
+    "en": "regirock",
+    "moves": [
+      {
+        "en": "charge_beam",
+        "ko": "차지빔",
+        "method": "level-up",
+        "level": 1
+      },
+      {
+        "en": "bulldoze",
+        "ko": "땅고르기",
+        "method": "level-up",
+        "level": 6
+      },
+      {
+        "en": "ancient_power",
+        "ko": "원시의힘",
+        "method": "level-up",
+        "level": 12
+      },
+      {
+        "en": "rock_slide",
+        "ko": "스톤샤워",
+        "method": "level-up",
+        "level": 24
+      },
+      {
+        "en": "curse",
+        "ko": "저주",
+        "method": "level-up",
+        "level": 30
+      },
+      {
+        "en": "iron_defense",
+        "ko": "철벽",
+        "method": "level-up",
+        "level": 36
+      },
+      {
+        "en": "hammer_arm",
+        "ko": "암해머",
+        "method": "level-up",
+        "level": 42
+      },
+      {
+        "en": "stone_edge",
+        "ko": "스톤에지",
+        "method": "level-up",
+        "level": 48
+      },
+      {
+        "en": "superpower",
+        "ko": "엄청난힘",
+        "method": "level-up",
+        "level": 54
+      },
+      {
+        "en": "lock_on",
+        "ko": "록온",
+        "method": "level-up",
+        "level": 60
+      },
+      {
+        "en": "zap_cannon",
+        "ko": "전자포",
+        "method": "level-up",
+        "level": 66
+      },
+      {
+        "en": "hyper_beam",
+        "ko": "파괴광선",
+        "method": "level-up",
+        "level": 72
+      },
+      {
+        "en": "explosion",
+        "ko": "대폭발",
+        "method": "level-up",
+        "level": 78
+      },
+      {
+        "en": "fire_punch",
+        "ko": "불꽃펀치",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "ice_punch",
+        "ko": "냉동펀치",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "thunder_punch",
+        "ko": "번개펀치",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "body_slam",
+        "ko": "누르기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "double_edge",
+        "ko": "이판사판태클",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "thunderbolt",
+        "ko": "10만볼트",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "thunder_wave",
+        "ko": "전기자석파",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "thunder",
+        "ko": "번개",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "earthquake",
+        "ko": "지진",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "dig",
+        "ko": "구멍파기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "rest",
+        "ko": "잠자기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "substitute",
+        "ko": "대타출동",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "protect",
+        "ko": "방어",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "sandstorm",
+        "ko": "모래바람",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "endure",
+        "ko": "버티기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "sleep_talk",
+        "ko": "잠꼬대",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "sunny_day",
+        "ko": "쾌청",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "facade",
+        "ko": "객기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "focus_punch",
+        "ko": "힘껏펀치",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "brick_break",
+        "ko": "깨트리기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "rock_tomb",
+        "ko": "암석봉인",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "sand_tomb",
+        "ko": "모래지옥",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "rock_blast",
+        "ko": "록블라스트",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "gravity",
+        "ko": "중력",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "fling",
+        "ko": "내던지기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "power_gem",
+        "ko": "파워젬",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "drain_punch",
+        "ko": "드레인펀치",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "focus_blast",
+        "ko": "기합구슬",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "earth_power",
+        "ko": "대지의힘",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "giga_impact",
+        "ko": "기가임팩트",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "flash_cannon",
+        "ko": "러스터캐논",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "iron_head",
+        "ko": "아이언헤드",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "stealth_rock",
+        "ko": "스텔스록",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "smack_down",
+        "ko": "떨어뜨리기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "heavy_slam",
+        "ko": "헤비봄버",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "stomping_tantrum",
+        "ko": "분함의발구르기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "body_press",
+        "ko": "바디프레스",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "meteor_beam",
+        "ko": "메테오빔",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "tera_blast",
+        "ko": "테라버스트",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "hard_press",
+        "ko": "하드프레스",
+        "method": "machine",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "id": 378,
+    "ko": "레지아이스",
+    "en": "regice",
+    "moves": [
+      {
+        "en": "icy_wind",
+        "ko": "얼어붙은바람",
+        "method": "level-up",
+        "level": 1
+      },
+      {
+        "en": "charge_beam",
+        "ko": "차지빔",
+        "method": "level-up",
+        "level": 1
+      },
+      {
+        "en": "bulldoze",
+        "ko": "땅고르기",
+        "method": "level-up",
+        "level": 6
+      },
+      {
+        "en": "ancient_power",
+        "ko": "원시의힘",
+        "method": "level-up",
+        "level": 12
+      },
+      {
+        "en": "ice_beam",
+        "ko": "냉동빔",
+        "method": "level-up",
+        "level": 24
+      },
+      {
+        "en": "curse",
+        "ko": "저주",
+        "method": "level-up",
+        "level": 30
+      },
+      {
+        "en": "amnesia",
+        "ko": "망각술",
+        "method": "level-up",
+        "level": 36
+      },
+      {
+        "en": "hammer_arm",
+        "ko": "암해머",
+        "method": "level-up",
+        "level": 42
+      },
+      {
+        "en": "blizzard",
+        "ko": "눈보라",
+        "method": "level-up",
+        "level": 48
+      },
+      {
+        "en": "superpower",
+        "ko": "엄청난힘",
+        "method": "level-up",
+        "level": 54
+      },
+      {
+        "en": "lock_on",
+        "ko": "록온",
+        "method": "level-up",
+        "level": 60
+      },
+      {
+        "en": "zap_cannon",
+        "ko": "전자포",
+        "method": "level-up",
+        "level": 66
+      },
+      {
+        "en": "hyper_beam",
+        "ko": "파괴광선",
+        "method": "level-up",
+        "level": 72
+      },
+      {
+        "en": "explosion",
+        "ko": "대폭발",
+        "method": "level-up",
+        "level": 78
+      },
+      {
+        "en": "ice_punch",
+        "ko": "냉동펀치",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "thunder_punch",
+        "ko": "번개펀치",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "body_slam",
+        "ko": "누르기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "thunderbolt",
+        "ko": "10만볼트",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "thunder_wave",
+        "ko": "전기자석파",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "thunder",
+        "ko": "번개",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "earthquake",
+        "ko": "지진",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "rest",
+        "ko": "잠자기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "rock_slide",
+        "ko": "스톤샤워",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "substitute",
+        "ko": "대타출동",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "protect",
+        "ko": "방어",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "endure",
+        "ko": "버티기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "sleep_talk",
+        "ko": "잠꼬대",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "rain_dance",
+        "ko": "비바라기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "facade",
+        "ko": "객기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "focus_punch",
+        "ko": "힘껏펀치",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "brick_break",
+        "ko": "깨트리기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "rock_tomb",
+        "ko": "암석봉인",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "icicle_spear",
+        "ko": "고드름침",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "gravity",
+        "ko": "중력",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "fling",
+        "ko": "내던지기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "focus_blast",
+        "ko": "기합구슬",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "giga_impact",
+        "ko": "기가임팩트",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "avalanche",
+        "ko": "눈사태",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "flash_cannon",
+        "ko": "러스터캐논",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "iron_head",
+        "ko": "아이언헤드",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "heavy_slam",
+        "ko": "헤비봄버",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "stomping_tantrum",
+        "ko": "분함의발구르기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "body_press",
+        "ko": "바디프레스",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "tera_blast",
+        "ko": "테라버스트",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "ice_spinner",
+        "ko": "아이스스피너",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "snowscape",
+        "ko": "설경",
+        "method": "machine",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "id": 379,
+    "ko": "레지스틸",
+    "en": "registeel",
+    "moves": [
+      {
+        "en": "charge_beam",
+        "ko": "차지빔",
+        "method": "level-up",
+        "level": 1
+      },
+      {
+        "en": "bulldoze",
+        "ko": "땅고르기",
+        "method": "level-up",
+        "level": 6
+      },
+      {
+        "en": "ancient_power",
+        "ko": "원시의힘",
+        "method": "level-up",
+        "level": 12
+      },
+      {
+        "en": "flash_cannon",
+        "ko": "러스터캐논",
+        "method": "level-up",
+        "level": 24
+      },
+      {
+        "en": "iron_head",
+        "ko": "아이언헤드",
+        "method": "level-up",
+        "level": 24
+      },
+      {
+        "en": "curse",
+        "ko": "저주",
+        "method": "level-up",
+        "level": 30
+      },
+      {
+        "en": "amnesia",
+        "ko": "망각술",
+        "method": "level-up",
+        "level": 36
+      },
+      {
+        "en": "iron_defense",
+        "ko": "철벽",
+        "method": "level-up",
+        "level": 36
+      },
+      {
+        "en": "hammer_arm",
+        "ko": "암해머",
+        "method": "level-up",
+        "level": 42
+      },
+      {
+        "en": "heavy_slam",
+        "ko": "헤비봄버",
+        "method": "level-up",
+        "level": 48
+      },
+      {
+        "en": "superpower",
+        "ko": "엄청난힘",
+        "method": "level-up",
+        "level": 54
+      },
+      {
+        "en": "lock_on",
+        "ko": "록온",
+        "method": "level-up",
+        "level": 60
+      },
+      {
+        "en": "zap_cannon",
+        "ko": "전자포",
+        "method": "level-up",
+        "level": 66
+      },
+      {
+        "en": "hyper_beam",
+        "ko": "파괴광선",
+        "method": "level-up",
+        "level": 72
+      },
+      {
+        "en": "explosion",
+        "ko": "대폭발",
+        "method": "level-up",
+        "level": 78
+      },
+      {
+        "en": "ice_punch",
+        "ko": "냉동펀치",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "thunder_punch",
+        "ko": "번개펀치",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "body_slam",
+        "ko": "누르기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "double_edge",
+        "ko": "이판사판태클",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "thunderbolt",
+        "ko": "10만볼트",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "thunder_wave",
+        "ko": "전기자석파",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "thunder",
+        "ko": "번개",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "earthquake",
+        "ko": "지진",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "rest",
+        "ko": "잠자기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "rock_slide",
+        "ko": "스톤샤워",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "substitute",
+        "ko": "대타출동",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "protect",
+        "ko": "방어",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "sandstorm",
+        "ko": "모래바람",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "endure",
+        "ko": "버티기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "sleep_talk",
+        "ko": "잠꼬대",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "rain_dance",
+        "ko": "비바라기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "sunny_day",
+        "ko": "쾌청",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "facade",
+        "ko": "객기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "focus_punch",
+        "ko": "힘껏펀치",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "brick_break",
+        "ko": "깨트리기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "rock_tomb",
+        "ko": "암석봉인",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "metal_sound",
+        "ko": "금속음",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "sand_tomb",
+        "ko": "모래지옥",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "gravity",
+        "ko": "중력",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "fling",
+        "ko": "내던지기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "focus_blast",
+        "ko": "기합구슬",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "giga_impact",
+        "ko": "기가임팩트",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "shadow_claw",
+        "ko": "섀도클로",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "stealth_rock",
+        "ko": "스텔스록",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "stomping_tantrum",
+        "ko": "분함의발구르기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "body_press",
+        "ko": "바디프레스",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "steel_beam",
+        "ko": "철제광선",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "meteor_beam",
+        "ko": "메테오빔",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "tera_blast",
+        "ko": "테라버스트",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "ice_spinner",
+        "ko": "아이스스피너",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "hard_press",
+        "ko": "하드프레스",
+        "method": "machine",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "id": 380,
+    "ko": "라티아스",
+    "en": "latias",
+    "moves": [
+      {
+        "en": "charm",
+        "ko": "애교부리기",
+        "method": "level-up",
+        "level": 1
+      },
+      {
+        "en": "stored_power",
+        "ko": "어시스트파워",
+        "method": "level-up",
+        "level": 1
+      },
+      {
+        "en": "helping_hand",
+        "ko": "도우미",
+        "method": "level-up",
+        "level": 5
+      },
+      {
+        "en": "recover",
+        "ko": "HP회복",
+        "method": "level-up",
+        "level": 10
+      },
+      {
+        "en": "tailwind",
+        "ko": "순풍",
+        "method": "level-up",
+        "level": 20
+      },
+      {
+        "en": "wish",
+        "ko": "희망사항",
+        "method": "level-up",
+        "level": 30
+      },
+      {
+        "en": "zen_headbutt",
+        "ko": "사념의박치기",
+        "method": "level-up",
+        "level": 40
+      },
+      {
+        "en": "dragon_pulse",
+        "ko": "용의파동",
+        "method": "level-up",
+        "level": 45
+      },
+      {
+        "en": "heal_pulse",
+        "ko": "치유파동",
+        "method": "level-up",
+        "level": 50
+      },
+      {
+        "en": "reflect_type",
+        "ko": "미러타입",
+        "method": "level-up",
+        "level": 55
+      },
+      {
+        "en": "psychic",
+        "ko": "사이코키네시스",
+        "method": "level-up",
+        "level": 60
+      },
+      {
+        "en": "guard_split",
+        "ko": "가드셰어",
+        "method": "level-up",
+        "level": 65
+      },
+      {
+        "en": "healing_wish",
+        "ko": "치유소원",
+        "method": "level-up",
+        "level": 70
+      },
+      {
+        "en": "fly",
+        "ko": "공중날기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "body_slam",
+        "ko": "누르기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "double_edge",
+        "ko": "이판사판태클",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "roar",
+        "ko": "울부짖기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "surf",
+        "ko": "파도타기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "ice_beam",
+        "ko": "냉동빔",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "hyper_beam",
+        "ko": "파괴광선",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "solar_beam",
+        "ko": "솔라빔",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "thunderbolt",
+        "ko": "10만볼트",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "thunder_wave",
+        "ko": "전기자석파",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "thunder",
+        "ko": "번개",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "earthquake",
+        "ko": "지진",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "agility",
+        "ko": "고속이동",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "light_screen",
+        "ko": "빛의장막",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "reflect",
+        "ko": "리플렉터",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "waterfall",
+        "ko": "폭포오르기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "swift",
+        "ko": "스피드스타",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "rest",
+        "ko": "잠자기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "substitute",
+        "ko": "대타출동",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "protect",
+        "ko": "방어",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "icy_wind",
+        "ko": "얼어붙은바람",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "outrage",
+        "ko": "역린",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "sandstorm",
+        "ko": "모래바람",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "endure",
+        "ko": "버티기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "sleep_talk",
+        "ko": "잠꼬대",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "baton_pass",
+        "ko": "배턴터치",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "rain_dance",
+        "ko": "비바라기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "sunny_day",
+        "ko": "쾌청",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "psych_up",
+        "ko": "자기암시",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "shadow_ball",
+        "ko": "섀도볼",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "future_sight",
+        "ko": "미래예지",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "whirlpool",
+        "ko": "바다회오리",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "facade",
+        "ko": "객기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "trick",
+        "ko": "트릭",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "weather_ball",
+        "ko": "웨더볼",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "air_cutter",
+        "ko": "에어커터",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "aerial_ace",
+        "ko": "제비반환",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "dragon_claw",
+        "ko": "드래곤클로",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "calm_mind",
+        "ko": "명상",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "dragon_dance",
+        "ko": "용의춤",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "water_pulse",
+        "ko": "물의파동",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "aura_sphere",
+        "ko": "파동탄",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "air_slash",
+        "ko": "에어슬래시",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "energy_ball",
+        "ko": "에너지볼",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "giga_impact",
+        "ko": "기가임팩트",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "shadow_claw",
+        "ko": "섀도클로",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "draco_meteor",
+        "ko": "용성군",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "grass_knot",
+        "ko": "풀묶기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "charge_beam",
+        "ko": "차지빔",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "psyshock",
+        "ko": "사이코쇼크",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "bulldoze",
+        "ko": "땅고르기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "draining_kiss",
+        "ko": "드레인키스",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "liquidation",
+        "ko": "아쿠아브레이크",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "breaking_swipe",
+        "ko": "와이드브레이커",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "scale_shot",
+        "ko": "스케일샷",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "dual_wingbeat",
+        "ko": "더블윙",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "tera_blast",
+        "ko": "테라버스트",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "chilling_water",
+        "ko": "찬물끼얹기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "dragon_cheer",
+        "ko": "드래곤옐",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "alluring_voice",
+        "ko": "매혹의보이스",
+        "method": "machine",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "id": 381,
+    "ko": "라티오스",
+    "en": "latios",
+    "moves": [
+      {
+        "en": "dragon_dance",
+        "ko": "용의춤",
+        "method": "level-up",
+        "level": 1
+      },
+      {
+        "en": "stored_power",
+        "ko": "어시스트파워",
+        "method": "level-up",
+        "level": 1
+      },
+      {
+        "en": "helping_hand",
+        "ko": "도우미",
+        "method": "level-up",
+        "level": 5
+      },
+      {
+        "en": "recover",
+        "ko": "HP회복",
+        "method": "level-up",
+        "level": 10
+      },
+      {
+        "en": "tailwind",
+        "ko": "순풍",
+        "method": "level-up",
+        "level": 20
+      },
+      {
+        "en": "ally_switch",
+        "ko": "사이드체인지",
+        "method": "level-up",
+        "level": 30
+      },
+      {
+        "en": "zen_headbutt",
+        "ko": "사념의박치기",
+        "method": "level-up",
+        "level": 40
+      },
+      {
+        "en": "dragon_pulse",
+        "ko": "용의파동",
+        "method": "level-up",
+        "level": 45
+      },
+      {
+        "en": "heal_pulse",
+        "ko": "치유파동",
+        "method": "level-up",
+        "level": 50
+      },
+      {
+        "en": "simple_beam",
+        "ko": "심플빔",
+        "method": "level-up",
+        "level": 55
+      },
+      {
+        "en": "psychic",
+        "ko": "사이코키네시스",
+        "method": "level-up",
+        "level": 60
+      },
+      {
+        "en": "power_split",
+        "ko": "파워셰어",
+        "method": "level-up",
+        "level": 65
+      },
+      {
+        "en": "memento",
+        "ko": "추억의선물",
+        "method": "level-up",
+        "level": 70
+      },
+      {
+        "en": "fly",
+        "ko": "공중날기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "body_slam",
+        "ko": "누르기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "double_edge",
+        "ko": "이판사판태클",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "roar",
+        "ko": "울부짖기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "surf",
+        "ko": "파도타기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "ice_beam",
+        "ko": "냉동빔",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "hyper_beam",
+        "ko": "파괴광선",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "solar_beam",
+        "ko": "솔라빔",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "thunderbolt",
+        "ko": "10만볼트",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "thunder_wave",
+        "ko": "전기자석파",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "thunder",
+        "ko": "번개",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "earthquake",
+        "ko": "지진",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "agility",
+        "ko": "고속이동",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "light_screen",
+        "ko": "빛의장막",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "reflect",
+        "ko": "리플렉터",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "waterfall",
+        "ko": "폭포오르기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "swift",
+        "ko": "스피드스타",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "rest",
+        "ko": "잠자기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "substitute",
+        "ko": "대타출동",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "protect",
+        "ko": "방어",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "icy_wind",
+        "ko": "얼어붙은바람",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "outrage",
+        "ko": "역린",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "sandstorm",
+        "ko": "모래바람",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "endure",
+        "ko": "버티기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "sleep_talk",
+        "ko": "잠꼬대",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "baton_pass",
+        "ko": "배턴터치",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "rain_dance",
+        "ko": "비바라기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "sunny_day",
+        "ko": "쾌청",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "psych_up",
+        "ko": "자기암시",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "shadow_ball",
+        "ko": "섀도볼",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "future_sight",
+        "ko": "미래예지",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "facade",
+        "ko": "객기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "trick",
+        "ko": "트릭",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "weather_ball",
+        "ko": "웨더볼",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "air_cutter",
+        "ko": "에어커터",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "aerial_ace",
+        "ko": "제비반환",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "dragon_claw",
+        "ko": "드래곤클로",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "calm_mind",
+        "ko": "명상",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "water_pulse",
+        "ko": "물의파동",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "aura_sphere",
+        "ko": "파동탄",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "air_slash",
+        "ko": "에어슬래시",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "energy_ball",
+        "ko": "에너지볼",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "giga_impact",
+        "ko": "기가임팩트",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "shadow_claw",
+        "ko": "섀도클로",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "draco_meteor",
+        "ko": "용성군",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "grass_knot",
+        "ko": "풀묶기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "charge_beam",
+        "ko": "차지빔",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "psyshock",
+        "ko": "사이코쇼크",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "bulldoze",
+        "ko": "땅고르기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "liquidation",
+        "ko": "아쿠아브레이크",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "breaking_swipe",
+        "ko": "와이드브레이커",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "scale_shot",
+        "ko": "스케일샷",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "flip_turn",
+        "ko": "퀵턴",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "dual_wingbeat",
+        "ko": "더블윙",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "tera_blast",
+        "ko": "테라버스트",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "chilling_water",
+        "ko": "찬물끼얹기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "dragon_cheer",
+        "ko": "드래곤옐",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "psychic_noise",
+        "ko": "사이코노이즈",
         "method": "machine",
         "level": 0
       }
@@ -38093,6 +42069,277 @@
     ]
   },
   {
+    "id": 474,
+    "ko": "폴리곤Z",
+    "en": "porygon_z",
+    "moves": [
+      {
+        "en": "recycle",
+        "ko": "리사이클",
+        "method": "level-up",
+        "level": 1
+      },
+      {
+        "en": "magnet_rise",
+        "ko": "전자부유",
+        "method": "level-up",
+        "level": 1
+      },
+      {
+        "en": "nasty_plot",
+        "ko": "나쁜음모",
+        "method": "level-up",
+        "level": 1
+      },
+      {
+        "en": "trick_room",
+        "ko": "트릭룸",
+        "method": "level-up",
+        "level": 1
+      },
+      {
+        "en": "agility",
+        "ko": "고속이동",
+        "method": "level-up",
+        "level": 30
+      },
+      {
+        "en": "recover",
+        "ko": "HP회복",
+        "method": "level-up",
+        "level": 35
+      },
+      {
+        "en": "discharge",
+        "ko": "방전",
+        "method": "level-up",
+        "level": 40
+      },
+      {
+        "en": "tri_attack",
+        "ko": "트라이어택",
+        "method": "level-up",
+        "level": 45
+      },
+      {
+        "en": "double_edge",
+        "ko": "이판사판태클",
+        "method": "level-up",
+        "level": 50
+      },
+      {
+        "en": "lock_on",
+        "ko": "록온",
+        "method": "level-up",
+        "level": 55
+      },
+      {
+        "en": "zap_cannon",
+        "ko": "전자포",
+        "method": "level-up",
+        "level": 60
+      },
+      {
+        "en": "hyper_beam",
+        "ko": "파괴광선",
+        "method": "level-up",
+        "level": 65
+      },
+      {
+        "en": "ice_beam",
+        "ko": "냉동빔",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "blizzard",
+        "ko": "눈보라",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "solar_beam",
+        "ko": "솔라빔",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "thunderbolt",
+        "ko": "10만볼트",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "thunder_wave",
+        "ko": "전기자석파",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "thunder",
+        "ko": "번개",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "psychic",
+        "ko": "사이코키네시스",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "swift",
+        "ko": "스피드스타",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "rest",
+        "ko": "잠자기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "substitute",
+        "ko": "대타출동",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "thief",
+        "ko": "도둑질",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "protect",
+        "ko": "방어",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "icy_wind",
+        "ko": "얼어붙은바람",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "endure",
+        "ko": "버티기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "sleep_talk",
+        "ko": "잠꼬대",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "rain_dance",
+        "ko": "비바라기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "sunny_day",
+        "ko": "쾌청",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "shadow_ball",
+        "ko": "섀도볼",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "uproar",
+        "ko": "소란피기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "facade",
+        "ko": "객기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "charge",
+        "ko": "충전",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "trick",
+        "ko": "트릭",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "gravity",
+        "ko": "중력",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "dark_pulse",
+        "ko": "악의파동",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "giga_impact",
+        "ko": "기가임팩트",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "zen_headbutt",
+        "ko": "사념의박치기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "charge_beam",
+        "ko": "차지빔",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "psyshock",
+        "ko": "사이코쇼크",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "foul_play",
+        "ko": "속임수",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "electroweb",
+        "ko": "일렉트릭네트",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "eerie_impulse",
+        "ko": "괴전파",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "tera_blast",
+        "ko": "테라버스트",
+        "method": "machine",
+        "level": 0
+      }
+    ]
+  },
+  {
     "id": 475,
     "ko": "엘레이드",
     "en": "gallade",
@@ -39416,6 +43663,620 @@
       {
         "en": "rising_voltage",
         "ko": "라이징볼트",
+        "method": "machine",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "id": 485,
+    "ko": "히드런",
+    "en": "heatran",
+    "moves": [
+      {
+        "en": "fire_spin",
+        "ko": "회오리불꽃",
+        "method": "level-up",
+        "level": 1
+      },
+      {
+        "en": "ancient_power",
+        "ko": "원시의힘",
+        "method": "level-up",
+        "level": 12
+      },
+      {
+        "en": "fire_fang",
+        "ko": "불꽃엄니",
+        "method": "level-up",
+        "level": 18
+      },
+      {
+        "en": "scary_face",
+        "ko": "겁나는얼굴",
+        "method": "level-up",
+        "level": 24
+      },
+      {
+        "en": "iron_head",
+        "ko": "아이언헤드",
+        "method": "level-up",
+        "level": 30
+      },
+      {
+        "en": "crunch",
+        "ko": "깨물어부수기",
+        "method": "level-up",
+        "level": 36
+      },
+      {
+        "en": "lava_plume",
+        "ko": "분연",
+        "method": "level-up",
+        "level": 42
+      },
+      {
+        "en": "metal_sound",
+        "ko": "금속음",
+        "method": "level-up",
+        "level": 48
+      },
+      {
+        "en": "earth_power",
+        "ko": "대지의힘",
+        "method": "level-up",
+        "level": 54
+      },
+      {
+        "en": "heat_wave",
+        "ko": "열풍",
+        "method": "level-up",
+        "level": 60
+      },
+      {
+        "en": "stone_edge",
+        "ko": "스톤에지",
+        "method": "level-up",
+        "level": 66
+      },
+      {
+        "en": "body_slam",
+        "ko": "누르기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "flamethrower",
+        "ko": "화염방사",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "hyper_beam",
+        "ko": "파괴광선",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "solar_beam",
+        "ko": "솔라빔",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "earthquake",
+        "ko": "지진",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "dig",
+        "ko": "구멍파기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "fire_blast",
+        "ko": "불대문자",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "rest",
+        "ko": "잠자기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "rock_slide",
+        "ko": "스톤샤워",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "substitute",
+        "ko": "대타출동",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "protect",
+        "ko": "방어",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "sandstorm",
+        "ko": "모래바람",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "endure",
+        "ko": "버티기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "sleep_talk",
+        "ko": "잠꼬대",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "sunny_day",
+        "ko": "쾌청",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "will_o_wisp",
+        "ko": "도깨비불",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "facade",
+        "ko": "객기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "taunt",
+        "ko": "도발",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "overheat",
+        "ko": "오버히트",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "rock_tomb",
+        "ko": "암석봉인",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "iron_defense",
+        "ko": "철벽",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "rock_blast",
+        "ko": "록블라스트",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "flare_blitz",
+        "ko": "플레어드라이브",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "dark_pulse",
+        "ko": "악의파동",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "dragon_pulse",
+        "ko": "용의파동",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "power_gem",
+        "ko": "파워젬",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "giga_impact",
+        "ko": "기가임팩트",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "flash_cannon",
+        "ko": "러스터캐논",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "stealth_rock",
+        "ko": "스텔스록",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "heavy_slam",
+        "ko": "헤비봄버",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "flame_charge",
+        "ko": "니트로차지",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "bulldoze",
+        "ko": "땅고르기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "heat_crash",
+        "ko": "히트스탬프",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "lunge",
+        "ko": "덤벼들기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "stomping_tantrum",
+        "ko": "분함의발구르기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "body_press",
+        "ko": "바디프레스",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "steel_beam",
+        "ko": "철제광선",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "burning_jealousy",
+        "ko": "질투의불꽃",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "scorching_sands",
+        "ko": "열사의대지",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "tera_blast",
+        "ko": "테라버스트",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "pounce",
+        "ko": "달려들기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "hard_press",
+        "ko": "하드프레스",
+        "method": "machine",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "id": 486,
+    "ko": "레지기가스",
+    "en": "regigigas",
+    "moves": [
+      {
+        "en": "confuse_ray",
+        "ko": "이상한빛",
+        "method": "level-up",
+        "level": 1
+      },
+      {
+        "en": "payback",
+        "ko": "보복",
+        "method": "level-up",
+        "level": 6
+      },
+      {
+        "en": "facade",
+        "ko": "객기",
+        "method": "level-up",
+        "level": 12
+      },
+      {
+        "en": "protect",
+        "ko": "방어",
+        "method": "level-up",
+        "level": 24
+      },
+      {
+        "en": "knock_off",
+        "ko": "탁쳐서떨구기",
+        "method": "level-up",
+        "level": 30
+      },
+      {
+        "en": "body_press",
+        "ko": "바디프레스",
+        "method": "level-up",
+        "level": 42
+      },
+      {
+        "en": "wide_guard",
+        "ko": "와이드가드",
+        "method": "level-up",
+        "level": 48
+      },
+      {
+        "en": "zen_headbutt",
+        "ko": "사념의박치기",
+        "method": "level-up",
+        "level": 54
+      },
+      {
+        "en": "heavy_slam",
+        "ko": "헤비봄버",
+        "method": "level-up",
+        "level": 60
+      },
+      {
+        "en": "hammer_arm",
+        "ko": "암해머",
+        "method": "level-up",
+        "level": 66
+      },
+      {
+        "en": "giga_impact",
+        "ko": "기가임팩트",
+        "method": "level-up",
+        "level": 72
+      },
+      {
+        "en": "fire_punch",
+        "ko": "불꽃펀치",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "ice_punch",
+        "ko": "냉동펀치",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "thunder_punch",
+        "ko": "번개펀치",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "body_slam",
+        "ko": "누르기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "double_edge",
+        "ko": "이판사판태클",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "hyper_beam",
+        "ko": "파괴광선",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "thunderbolt",
+        "ko": "10만볼트",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "thunder_wave",
+        "ko": "전기자석파",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "thunder",
+        "ko": "번개",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "earthquake",
+        "ko": "지진",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "rest",
+        "ko": "잠자기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "rock_slide",
+        "ko": "스톤샤워",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "substitute",
+        "ko": "대타출동",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "icy_wind",
+        "ko": "얼어붙은바람",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "endure",
+        "ko": "버티기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "sleep_talk",
+        "ko": "잠꼬대",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "rain_dance",
+        "ko": "비바라기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "sunny_day",
+        "ko": "쾌청",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "focus_punch",
+        "ko": "힘껏펀치",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "brick_break",
+        "ko": "깨트리기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "rock_tomb",
+        "ko": "암석봉인",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "gravity",
+        "ko": "중력",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "fling",
+        "ko": "내던지기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "drain_punch",
+        "ko": "드레인펀치",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "focus_blast",
+        "ko": "기합구슬",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "earth_power",
+        "ko": "대지의힘",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "avalanche",
+        "ko": "눈사태",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "iron_head",
+        "ko": "아이언헤드",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "stone_edge",
+        "ko": "스톤에지",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "smack_down",
+        "ko": "떨어뜨리기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "bulldoze",
+        "ko": "땅고르기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "heat_crash",
+        "ko": "히트스탬프",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "high_horsepower",
+        "ko": "10만마력",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "stomping_tantrum",
+        "ko": "분함의발구르기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "tera_blast",
+        "ko": "테라버스트",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "hard_press",
+        "ko": "하드프레스",
         "method": "machine",
         "level": 0
       }
@@ -48999,6 +53860,271 @@
     ]
   },
   {
+    "id": 615,
+    "ko": "프리지오",
+    "en": "cryogonal",
+    "moves": [
+      {
+        "en": "bind",
+        "ko": "조이기",
+        "method": "level-up",
+        "level": 1
+      },
+      {
+        "en": "ice_shard",
+        "ko": "얼음뭉치",
+        "method": "level-up",
+        "level": 1
+      },
+      {
+        "en": "confuse_ray",
+        "ko": "이상한빛",
+        "method": "level-up",
+        "level": 4
+      },
+      {
+        "en": "rapid_spin",
+        "ko": "고속스핀",
+        "method": "level-up",
+        "level": 8
+      },
+      {
+        "en": "icy_wind",
+        "ko": "얼어붙은바람",
+        "method": "level-up",
+        "level": 12
+      },
+      {
+        "en": "haze",
+        "ko": "흑안개",
+        "method": "level-up",
+        "level": 16
+      },
+      {
+        "en": "ancient_power",
+        "ko": "원시의힘",
+        "method": "level-up",
+        "level": 20
+      },
+      {
+        "en": "night_slash",
+        "ko": "깜짝베기",
+        "method": "level-up",
+        "level": 32
+      },
+      {
+        "en": "freeze_dry",
+        "ko": "프리즈드라이",
+        "method": "level-up",
+        "level": 36
+      },
+      {
+        "en": "light_screen",
+        "ko": "빛의장막",
+        "method": "level-up",
+        "level": 40
+      },
+      {
+        "en": "reflect",
+        "ko": "리플렉터",
+        "method": "level-up",
+        "level": 40
+      },
+      {
+        "en": "recover",
+        "ko": "HP회복",
+        "method": "level-up",
+        "level": 44
+      },
+      {
+        "en": "ice_beam",
+        "ko": "냉동빔",
+        "method": "level-up",
+        "level": 48
+      },
+      {
+        "en": "acid_armor",
+        "ko": "녹기",
+        "method": "level-up",
+        "level": 52
+      },
+      {
+        "en": "solar_beam",
+        "ko": "솔라빔",
+        "method": "level-up",
+        "level": 56
+      },
+      {
+        "en": "sheer_cold",
+        "ko": "절대영도",
+        "method": "level-up",
+        "level": 60
+      },
+      {
+        "en": "body_slam",
+        "ko": "누르기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "blizzard",
+        "ko": "눈보라",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "hyper_beam",
+        "ko": "파괴광선",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "rest",
+        "ko": "잠자기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "substitute",
+        "ko": "대타출동",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "protect",
+        "ko": "방어",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "scary_face",
+        "ko": "겁나는얼굴",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "endure",
+        "ko": "버티기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "sleep_talk",
+        "ko": "잠꼬대",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "rain_dance",
+        "ko": "비바라기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "facade",
+        "ko": "객기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "icicle_spear",
+        "ko": "고드름침",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "iron_defense",
+        "ko": "철벽",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "water_pulse",
+        "ko": "물의파동",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "poison_jab",
+        "ko": "독찌르기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "giga_impact",
+        "ko": "기가임팩트",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "avalanche",
+        "ko": "눈사태",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "flash_cannon",
+        "ko": "러스터캐논",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "acrobatics",
+        "ko": "애크러뱃",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "triple_axel",
+        "ko": "트리플악셀",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "tera_blast",
+        "ko": "테라버스트",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "ice_spinner",
+        "ko": "아이스스피너",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "snowscape",
+        "ko": "설경",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "chilling_water",
+        "ko": "찬물끼얹기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "explosion",
+        "ko": "대폭발",
+        "method": "egg",
+        "level": 0
+      },
+      {
+        "en": "frost_breath",
+        "ko": "얼음숨결",
+        "method": "egg",
+        "level": 0
+      },
+      {
+        "en": "aurora_veil",
+        "ko": "오로라베일",
+        "method": "egg",
+        "level": 0
+      }
+    ]
+  },
+  {
     "id": 618,
     "ko": "메더",
     "en": "stunfisk",
@@ -50617,6 +55743,963 @@
       {
         "en": "safeguard",
         "ko": "신비의부적",
+        "method": "machine",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "id": 638,
+    "ko": "코바르온",
+    "en": "cobalion",
+    "moves": [
+      {
+        "en": "quick_attack",
+        "ko": "전광석화",
+        "method": "level-up",
+        "level": 1
+      },
+      {
+        "en": "helping_hand",
+        "ko": "도우미",
+        "method": "level-up",
+        "level": 1
+      },
+      {
+        "en": "work_up",
+        "ko": "분발",
+        "method": "level-up",
+        "level": 1
+      },
+      {
+        "en": "quick_guard",
+        "ko": "패스트가드",
+        "method": "level-up",
+        "level": 14
+      },
+      {
+        "en": "metal_burst",
+        "ko": "메탈버스트",
+        "method": "level-up",
+        "level": 35
+      },
+      {
+        "en": "sacred_sword",
+        "ko": "성스러운칼",
+        "method": "level-up",
+        "level": 49
+      },
+      {
+        "en": "swords_dance",
+        "ko": "칼춤",
+        "method": "level-up",
+        "level": 56
+      },
+      {
+        "en": "iron_head",
+        "ko": "아이언헤드",
+        "method": "level-up",
+        "level": 63
+      },
+      {
+        "en": "close_combat",
+        "ko": "인파이트",
+        "method": "level-up",
+        "level": 70
+      },
+      {
+        "en": "body_slam",
+        "ko": "누르기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "double_edge",
+        "ko": "이판사판태클",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "roar",
+        "ko": "울부짖기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "hyper_beam",
+        "ko": "파괴광선",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "thunder_wave",
+        "ko": "전기자석파",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "reflect",
+        "ko": "리플렉터",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "swift",
+        "ko": "스피드스타",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "rest",
+        "ko": "잠자기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "substitute",
+        "ko": "대타출동",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "reversal",
+        "ko": "기사회생",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "protect",
+        "ko": "방어",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "scary_face",
+        "ko": "겁나는얼굴",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "sandstorm",
+        "ko": "모래바람",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "endure",
+        "ko": "버티기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "sleep_talk",
+        "ko": "잠꼬대",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "rain_dance",
+        "ko": "비바라기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "sunny_day",
+        "ko": "쾌청",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "psych_up",
+        "ko": "자기암시",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "facade",
+        "ko": "객기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "taunt",
+        "ko": "도발",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "brick_break",
+        "ko": "깨트리기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "metal_sound",
+        "ko": "금속음",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "aerial_ace",
+        "ko": "제비반환",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "iron_defense",
+        "ko": "철벽",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "calm_mind",
+        "ko": "명상",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "aura_sphere",
+        "ko": "파동탄",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "poison_jab",
+        "ko": "독찌르기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "air_slash",
+        "ko": "에어슬래시",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "x_scissor",
+        "ko": "시저크로스",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "vacuum_wave",
+        "ko": "진공파",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "focus_blast",
+        "ko": "기합구슬",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "giga_impact",
+        "ko": "기가임팩트",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "zen_headbutt",
+        "ko": "사념의박치기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "flash_cannon",
+        "ko": "러스터캐논",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "stone_edge",
+        "ko": "스톤에지",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "stealth_rock",
+        "ko": "스텔스록",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "heavy_slam",
+        "ko": "헤비봄버",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "volt_switch",
+        "ko": "볼트체인지",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "smart_strike",
+        "ko": "스마트혼",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "body_press",
+        "ko": "바디프레스",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "steel_beam",
+        "ko": "철제광선",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "coaching",
+        "ko": "코칭",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "tera_blast",
+        "ko": "테라버스트",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "upper_hand",
+        "ko": "기선제압",
+        "method": "machine",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "id": 639,
+    "ko": "테라키온",
+    "en": "terrakion",
+    "moves": [
+      {
+        "en": "quick_attack",
+        "ko": "전광석화",
+        "method": "level-up",
+        "level": 1
+      },
+      {
+        "en": "helping_hand",
+        "ko": "도우미",
+        "method": "level-up",
+        "level": 1
+      },
+      {
+        "en": "work_up",
+        "ko": "분발",
+        "method": "level-up",
+        "level": 1
+      },
+      {
+        "en": "smack_down",
+        "ko": "떨어뜨리기",
+        "method": "level-up",
+        "level": 7
+      },
+      {
+        "en": "quick_guard",
+        "ko": "패스트가드",
+        "method": "level-up",
+        "level": 14
+      },
+      {
+        "en": "rock_slide",
+        "ko": "스톤샤워",
+        "method": "level-up",
+        "level": 35
+      },
+      {
+        "en": "sacred_sword",
+        "ko": "성스러운칼",
+        "method": "level-up",
+        "level": 49
+      },
+      {
+        "en": "swords_dance",
+        "ko": "칼춤",
+        "method": "level-up",
+        "level": 56
+      },
+      {
+        "en": "stone_edge",
+        "ko": "스톤에지",
+        "method": "level-up",
+        "level": 63
+      },
+      {
+        "en": "close_combat",
+        "ko": "인파이트",
+        "method": "level-up",
+        "level": 70
+      },
+      {
+        "en": "body_slam",
+        "ko": "누르기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "double_edge",
+        "ko": "이판사판태클",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "roar",
+        "ko": "울부짖기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "hyper_beam",
+        "ko": "파괴광선",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "earthquake",
+        "ko": "지진",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "reflect",
+        "ko": "리플렉터",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "swift",
+        "ko": "스피드스타",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "rest",
+        "ko": "잠자기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "substitute",
+        "ko": "대타출동",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "reversal",
+        "ko": "기사회생",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "protect",
+        "ko": "방어",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "scary_face",
+        "ko": "겁나는얼굴",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "sandstorm",
+        "ko": "모래바람",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "endure",
+        "ko": "버티기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "sleep_talk",
+        "ko": "잠꼬대",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "psych_up",
+        "ko": "자기암시",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "facade",
+        "ko": "객기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "taunt",
+        "ko": "도발",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "brick_break",
+        "ko": "깨트리기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "rock_tomb",
+        "ko": "암석봉인",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "aerial_ace",
+        "ko": "제비반환",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "calm_mind",
+        "ko": "명상",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "rock_blast",
+        "ko": "록블라스트",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "aura_sphere",
+        "ko": "파동탄",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "poison_jab",
+        "ko": "독찌르기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "air_slash",
+        "ko": "에어슬래시",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "x_scissor",
+        "ko": "시저크로스",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "focus_blast",
+        "ko": "기합구슬",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "earth_power",
+        "ko": "대지의힘",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "giga_impact",
+        "ko": "기가임팩트",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "zen_headbutt",
+        "ko": "사념의박치기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "iron_head",
+        "ko": "아이언헤드",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "stealth_rock",
+        "ko": "스텔스록",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "bulldoze",
+        "ko": "땅고르기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "high_horsepower",
+        "ko": "10만마력",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "smart_strike",
+        "ko": "스마트혼",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "stomping_tantrum",
+        "ko": "분함의발구르기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "coaching",
+        "ko": "코칭",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "tera_blast",
+        "ko": "테라버스트",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "upper_hand",
+        "ko": "기선제압",
+        "method": "machine",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "id": 640,
+    "ko": "비리디온",
+    "en": "virizion",
+    "moves": [
+      {
+        "en": "quick_attack",
+        "ko": "전광석화",
+        "method": "level-up",
+        "level": 1
+      },
+      {
+        "en": "helping_hand",
+        "ko": "도우미",
+        "method": "level-up",
+        "level": 1
+      },
+      {
+        "en": "work_up",
+        "ko": "분발",
+        "method": "level-up",
+        "level": 1
+      },
+      {
+        "en": "magical_leaf",
+        "ko": "매지컬리프",
+        "method": "level-up",
+        "level": 7
+      },
+      {
+        "en": "quick_guard",
+        "ko": "패스트가드",
+        "method": "level-up",
+        "level": 14
+      },
+      {
+        "en": "giga_drain",
+        "ko": "기가드레인",
+        "method": "level-up",
+        "level": 35
+      },
+      {
+        "en": "synthesis",
+        "ko": "광합성",
+        "method": "level-up",
+        "level": 42
+      },
+      {
+        "en": "sacred_sword",
+        "ko": "성스러운칼",
+        "method": "level-up",
+        "level": 49
+      },
+      {
+        "en": "swords_dance",
+        "ko": "칼춤",
+        "method": "level-up",
+        "level": 56
+      },
+      {
+        "en": "leaf_blade",
+        "ko": "리프블레이드",
+        "method": "level-up",
+        "level": 63
+      },
+      {
+        "en": "close_combat",
+        "ko": "인파이트",
+        "method": "level-up",
+        "level": 70
+      },
+      {
+        "en": "body_slam",
+        "ko": "누르기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "double_edge",
+        "ko": "이판사판태클",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "roar",
+        "ko": "울부짖기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "hyper_beam",
+        "ko": "파괴광선",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "solar_beam",
+        "ko": "솔라빔",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "light_screen",
+        "ko": "빛의장막",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "reflect",
+        "ko": "리플렉터",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "swift",
+        "ko": "스피드스타",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "rest",
+        "ko": "잠자기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "substitute",
+        "ko": "대타출동",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "reversal",
+        "ko": "기사회생",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "protect",
+        "ko": "방어",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "scary_face",
+        "ko": "겁나는얼굴",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "endure",
+        "ko": "버티기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "sleep_talk",
+        "ko": "잠꼬대",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "sunny_day",
+        "ko": "쾌청",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "psych_up",
+        "ko": "자기암시",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "facade",
+        "ko": "객기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "taunt",
+        "ko": "도발",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "brick_break",
+        "ko": "깨트리기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "bullet_seed",
+        "ko": "씨기관총",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "aerial_ace",
+        "ko": "제비반환",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "calm_mind",
+        "ko": "명상",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "aura_sphere",
+        "ko": "파동탄",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "seed_bomb",
+        "ko": "씨폭탄",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "air_slash",
+        "ko": "에어슬래시",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "x_scissor",
+        "ko": "시저크로스",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "vacuum_wave",
+        "ko": "진공파",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "focus_blast",
+        "ko": "기합구슬",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "energy_ball",
+        "ko": "에너지볼",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "giga_impact",
+        "ko": "기가임팩트",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "zen_headbutt",
+        "ko": "사념의박치기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "leaf_storm",
+        "ko": "리프스톰",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "stone_edge",
+        "ko": "스톤에지",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "grass_knot",
+        "ko": "풀묶기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "solar_blade",
+        "ko": "솔라블레이드",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "smart_strike",
+        "ko": "스마트혼",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "grassy_glide",
+        "ko": "그래스슬라이더",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "coaching",
+        "ko": "코칭",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "tera_blast",
+        "ko": "테라버스트",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "trailblaze",
+        "ko": "개척하기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "upper_hand",
+        "ko": "기선제압",
         "method": "machine",
         "level": 0
       }
@@ -75979,6 +82062,440 @@
     ]
   },
   {
+    "id": 894,
+    "ko": "레지에레키",
+    "en": "regieleki",
+    "moves": [
+      {
+        "en": "rapid_spin",
+        "ko": "고속스핀",
+        "method": "level-up",
+        "level": 1
+      },
+      {
+        "en": "electroweb",
+        "ko": "일렉트릭네트",
+        "method": "level-up",
+        "level": 6
+      },
+      {
+        "en": "ancient_power",
+        "ko": "원시의힘",
+        "method": "level-up",
+        "level": 12
+      },
+      {
+        "en": "thunder_wave",
+        "ko": "전기자석파",
+        "method": "level-up",
+        "level": 24
+      },
+      {
+        "en": "extreme_speed",
+        "ko": "신속",
+        "method": "level-up",
+        "level": 30
+      },
+      {
+        "en": "thunderbolt",
+        "ko": "10만볼트",
+        "method": "level-up",
+        "level": 42
+      },
+      {
+        "en": "magnet_rise",
+        "ko": "전자부유",
+        "method": "level-up",
+        "level": 48
+      },
+      {
+        "en": "thrash",
+        "ko": "난동부리기",
+        "method": "level-up",
+        "level": 54
+      },
+      {
+        "en": "lock_on",
+        "ko": "록온",
+        "method": "level-up",
+        "level": 60
+      },
+      {
+        "en": "zap_cannon",
+        "ko": "전자포",
+        "method": "level-up",
+        "level": 66
+      },
+      {
+        "en": "hyper_beam",
+        "ko": "파괴광선",
+        "method": "level-up",
+        "level": 72
+      },
+      {
+        "en": "explosion",
+        "ko": "대폭발",
+        "method": "level-up",
+        "level": 78
+      },
+      {
+        "en": "body_slam",
+        "ko": "누르기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "thunder",
+        "ko": "번개",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "agility",
+        "ko": "고속이동",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "light_screen",
+        "ko": "빛의장막",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "reflect",
+        "ko": "리플렉터",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "swift",
+        "ko": "스피드스타",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "rest",
+        "ko": "잠자기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "substitute",
+        "ko": "대타출동",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "protect",
+        "ko": "방어",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "endure",
+        "ko": "버티기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "sleep_talk",
+        "ko": "잠꼬대",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "rain_dance",
+        "ko": "비바라기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "facade",
+        "ko": "객기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "charge",
+        "ko": "충전",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "giga_impact",
+        "ko": "기가임팩트",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "charge_beam",
+        "ko": "차지빔",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "electro_ball",
+        "ko": "일렉트릭볼",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "acrobatics",
+        "ko": "애크러뱃",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "volt_switch",
+        "ko": "볼트체인지",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "wild_charge",
+        "ko": "와일드볼트",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "eerie_impulse",
+        "ko": "괴전파",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "electric_terrain",
+        "ko": "일렉트릭필드",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "tera_blast",
+        "ko": "테라버스트",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "supercell_slam",
+        "ko": "썬더다이브",
+        "method": "machine",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "id": 895,
+    "ko": "레지드래고",
+    "en": "regidrago",
+    "moves": [
+      {
+        "en": "bite",
+        "ko": "물기",
+        "method": "level-up",
+        "level": 6
+      },
+      {
+        "en": "ancient_power",
+        "ko": "원시의힘",
+        "method": "level-up",
+        "level": 12
+      },
+      {
+        "en": "crunch",
+        "ko": "깨물어부수기",
+        "method": "level-up",
+        "level": 30
+      },
+      {
+        "en": "dragon_claw",
+        "ko": "드래곤클로",
+        "method": "level-up",
+        "level": 36
+      },
+      {
+        "en": "hammer_arm",
+        "ko": "암해머",
+        "method": "level-up",
+        "level": 42
+      },
+      {
+        "en": "dragon_dance",
+        "ko": "용의춤",
+        "method": "level-up",
+        "level": 48
+      },
+      {
+        "en": "thrash",
+        "ko": "난동부리기",
+        "method": "level-up",
+        "level": 54
+      },
+      {
+        "en": "focus_energy",
+        "ko": "기충전",
+        "method": "level-up",
+        "level": 60
+      },
+      {
+        "en": "hyper_beam",
+        "ko": "파괴광선",
+        "method": "level-up",
+        "level": 72
+      },
+      {
+        "en": "explosion",
+        "ko": "대폭발",
+        "method": "level-up",
+        "level": 78
+      },
+      {
+        "en": "body_slam",
+        "ko": "누르기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "earthquake",
+        "ko": "지진",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "light_screen",
+        "ko": "빛의장막",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "reflect",
+        "ko": "리플렉터",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "swift",
+        "ko": "스피드스타",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "rest",
+        "ko": "잠자기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "substitute",
+        "ko": "대타출동",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "reversal",
+        "ko": "기사회생",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "protect",
+        "ko": "방어",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "outrage",
+        "ko": "역린",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "endure",
+        "ko": "버티기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "sleep_talk",
+        "ko": "잠꼬대",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "facade",
+        "ko": "객기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "dragon_pulse",
+        "ko": "용의파동",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "earth_power",
+        "ko": "대지의힘",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "giga_impact",
+        "ko": "기가임팩트",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "thunder_fang",
+        "ko": "번개엄니",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "ice_fang",
+        "ko": "얼음엄니",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "fire_fang",
+        "ko": "불꽃엄니",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "draco_meteor",
+        "ko": "용성군",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "breaking_swipe",
+        "ko": "와이드브레이커",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "scale_shot",
+        "ko": "스케일샷",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "tera_blast",
+        "ko": "테라버스트",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "dragon_cheer",
+        "ko": "드래곤옐",
+        "method": "machine",
+        "level": 0
+      }
+    ]
+  },
+  {
     "id": 899,
     "ko": "신비록",
     "en": "wyrdeer",
@@ -81750,6 +88267,301 @@
     ]
   },
   {
+    "id": 945,
+    "ko": "태깅구르",
+    "en": "grafaiai",
+    "moves": [
+      {
+        "en": "acid_spray",
+        "ko": "애시드봄",
+        "method": "level-up",
+        "level": 5
+      },
+      {
+        "en": "switcheroo",
+        "ko": "바꿔치기",
+        "method": "level-up",
+        "level": 11
+      },
+      {
+        "en": "poison_fang",
+        "ko": "맹독엄니",
+        "method": "level-up",
+        "level": 14
+      },
+      {
+        "en": "flatter",
+        "ko": "부추기기",
+        "method": "level-up",
+        "level": 18
+      },
+      {
+        "en": "u_turn",
+        "ko": "유턴",
+        "method": "level-up",
+        "level": 25
+      },
+      {
+        "en": "poison_jab",
+        "ko": "독찌르기",
+        "method": "level-up",
+        "level": 33
+      },
+      {
+        "en": "taunt",
+        "ko": "도발",
+        "method": "level-up",
+        "level": 37
+      },
+      {
+        "en": "substitute",
+        "ko": "대타출동",
+        "method": "level-up",
+        "level": 40
+      },
+      {
+        "en": "knock_off",
+        "ko": "탁쳐서떨구기",
+        "method": "level-up",
+        "level": 45
+      },
+      {
+        "en": "gunk_shot",
+        "ko": "더스트슈트",
+        "method": "level-up",
+        "level": 51
+      },
+      {
+        "en": "swords_dance",
+        "ko": "칼춤",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "double_edge",
+        "ko": "이판사판태클",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "low_kick",
+        "ko": "안다리걸기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "dig",
+        "ko": "구멍파기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "toxic",
+        "ko": "맹독",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "rest",
+        "ko": "잠자기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "super_fang",
+        "ko": "분노의앞니",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "thief",
+        "ko": "도둑질",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "protect",
+        "ko": "방어",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "scary_face",
+        "ko": "겁나는얼굴",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "sludge_bomb",
+        "ko": "오물폭탄",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "mud_slap",
+        "ko": "진흙뿌리기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "endure",
+        "ko": "버티기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "sleep_talk",
+        "ko": "잠꼬대",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "baton_pass",
+        "ko": "배턴터치",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "encore",
+        "ko": "앙코르",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "rain_dance",
+        "ko": "비바라기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "sunny_day",
+        "ko": "쾌청",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "psych_up",
+        "ko": "자기암시",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "facade",
+        "ko": "객기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "helping_hand",
+        "ko": "도우미",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "endeavor",
+        "ko": "죽기살기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "mud_shot",
+        "ko": "머드샷",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "fling",
+        "ko": "내던지기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "x_scissor",
+        "ko": "시저크로스",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "giga_impact",
+        "ko": "기가임팩트",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "nasty_plot",
+        "ko": "나쁜음모",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "shadow_claw",
+        "ko": "섀도클로",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "venoshock",
+        "ko": "베놈쇼크",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "sludge_wave",
+        "ko": "오물웨이브",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "low_sweep",
+        "ko": "로킥",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "foul_play",
+        "ko": "속임수",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "acrobatics",
+        "ko": "애크러뱃",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "throat_chop",
+        "ko": "지옥찌르기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "skitter_smack",
+        "ko": "엄습하는일격",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "tera_blast",
+        "ko": "테라버스트",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "pounce",
+        "ko": "달려들기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "trailblaze",
+        "ko": "개척하기",
+        "method": "machine",
+        "level": 0
+      }
+    ]
+  },
+  {
     "id": 952,
     "ko": "스코빌런",
     "en": "scovillain",
@@ -83888,6 +90700,753 @@
         "en": "tera_blast",
         "ko": "테라버스트",
         "method": "machine",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "id": 973,
+    "ko": "꼬이밍고",
+    "en": "flamigo",
+    "moves": [
+      {
+        "en": "copycat",
+        "ko": "흉내쟁이",
+        "method": "level-up",
+        "level": 1
+      },
+      {
+        "en": "detect",
+        "ko": "판별",
+        "method": "level-up",
+        "level": 9
+      },
+      {
+        "en": "focus_energy",
+        "ko": "기충전",
+        "method": "level-up",
+        "level": 15
+      },
+      {
+        "en": "low_kick",
+        "ko": "안다리걸기",
+        "method": "level-up",
+        "level": 18
+      },
+      {
+        "en": "feint",
+        "ko": "페인트",
+        "method": "level-up",
+        "level": 21
+      },
+      {
+        "en": "payback",
+        "ko": "보복",
+        "method": "level-up",
+        "level": 27
+      },
+      {
+        "en": "roost",
+        "ko": "날개쉬기",
+        "method": "level-up",
+        "level": 31
+      },
+      {
+        "en": "air_slash",
+        "ko": "에어슬래시",
+        "method": "level-up",
+        "level": 35
+      },
+      {
+        "en": "mega_kick",
+        "ko": "메가톤킥",
+        "method": "level-up",
+        "level": 39
+      },
+      {
+        "en": "wide_guard",
+        "ko": "와이드가드",
+        "method": "level-up",
+        "level": 44
+      },
+      {
+        "en": "throat_chop",
+        "ko": "지옥찌르기",
+        "method": "level-up",
+        "level": 48
+      },
+      {
+        "en": "brave_bird",
+        "ko": "브레이브버드",
+        "method": "level-up",
+        "level": 54
+      },
+      {
+        "en": "swords_dance",
+        "ko": "칼춤",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "fly",
+        "ko": "공중날기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "hyper_beam",
+        "ko": "파괴광선",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "agility",
+        "ko": "고속이동",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "rest",
+        "ko": "잠자기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "substitute",
+        "ko": "대타출동",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "thief",
+        "ko": "도둑질",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "reversal",
+        "ko": "기사회생",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "protect",
+        "ko": "방어",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "endure",
+        "ko": "버티기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "sleep_talk",
+        "ko": "잠꼬대",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "psych_up",
+        "ko": "자기암시",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "facade",
+        "ko": "객기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "taunt",
+        "ko": "도발",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "endeavor",
+        "ko": "죽기살기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "feather_dance",
+        "ko": "깃털댄스",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "air_cutter",
+        "ko": "에어커터",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "aerial_ace",
+        "ko": "제비반환",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "bulk_up",
+        "ko": "벌크업",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "water_pulse",
+        "ko": "물의파동",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "tailwind",
+        "ko": "순풍",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "u_turn",
+        "ko": "유턴",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "close_combat",
+        "ko": "인파이트",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "fling",
+        "ko": "내던지기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "giga_impact",
+        "ko": "기가임팩트",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "low_sweep",
+        "ko": "로킥",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "acrobatics",
+        "ko": "애크러뱃",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "hurricane",
+        "ko": "폭풍",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "lunge",
+        "ko": "덤벼들기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "liquidation",
+        "ko": "아쿠아브레이크",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "dual_wingbeat",
+        "ko": "더블윙",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "tera_blast",
+        "ko": "테라버스트",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "pounce",
+        "ko": "달려들기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "chilling_water",
+        "ko": "찬물끼얹기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "upper_hand",
+        "ko": "기선제압",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "double_team",
+        "ko": "그림자분신",
+        "method": "egg",
+        "level": 0
+      },
+      {
+        "en": "sky_attack",
+        "ko": "불새",
+        "method": "egg",
+        "level": 0
+      },
+      {
+        "en": "quick_guard",
+        "ko": "패스트가드",
+        "method": "egg",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "id": 977,
+    "ko": "어써러셔",
+    "en": "dondozo",
+    "moves": [
+      {
+        "en": "tickle",
+        "ko": "간지르기",
+        "method": "level-up",
+        "level": 5
+      },
+      {
+        "en": "flail",
+        "ko": "바둥바둥",
+        "method": "level-up",
+        "level": 10
+      },
+      {
+        "en": "sleep_talk",
+        "ko": "잠꼬대",
+        "method": "level-up",
+        "level": 15
+      },
+      {
+        "en": "dive",
+        "ko": "다이빙",
+        "method": "level-up",
+        "level": 20
+      },
+      {
+        "en": "noble_roar",
+        "ko": "부르짖기",
+        "method": "level-up",
+        "level": 25
+      },
+      {
+        "en": "soak",
+        "ko": "물붓기",
+        "method": "level-up",
+        "level": 30
+      },
+      {
+        "en": "body_slam",
+        "ko": "누르기",
+        "method": "level-up",
+        "level": 35
+      },
+      {
+        "en": "aqua_tail",
+        "ko": "아쿠아테일",
+        "method": "level-up",
+        "level": 40
+      },
+      {
+        "en": "rain_dance",
+        "ko": "비바라기",
+        "method": "level-up",
+        "level": 45
+      },
+      {
+        "en": "heavy_slam",
+        "ko": "헤비봄버",
+        "method": "level-up",
+        "level": 55
+      },
+      {
+        "en": "double_edge",
+        "ko": "이판사판태클",
+        "method": "level-up",
+        "level": 60
+      },
+      {
+        "en": "wave_crash",
+        "ko": "웨이브태클",
+        "method": "level-up",
+        "level": 65
+      },
+      {
+        "en": "hydro_pump",
+        "ko": "하이드로펌프",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "surf",
+        "ko": "파도타기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "hyper_beam",
+        "ko": "파괴광선",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "earthquake",
+        "ko": "지진",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "waterfall",
+        "ko": "폭포오르기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "rock_slide",
+        "ko": "스톤샤워",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "substitute",
+        "ko": "대타출동",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "protect",
+        "ko": "방어",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "scary_face",
+        "ko": "겁나는얼굴",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "outrage",
+        "ko": "역린",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "endure",
+        "ko": "버티기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "crunch",
+        "ko": "깨물어부수기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "facade",
+        "ko": "객기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "water_pulse",
+        "ko": "물의파동",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "giga_impact",
+        "ko": "기가임팩트",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "avalanche",
+        "ko": "눈사태",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "ice_fang",
+        "ko": "얼음엄니",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "zen_headbutt",
+        "ko": "사념의박치기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "bulldoze",
+        "ko": "땅고르기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "stomping_tantrum",
+        "ko": "분함의발구르기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "liquidation",
+        "ko": "아쿠아브레이크",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "body_press",
+        "ko": "바디프레스",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "tera_blast",
+        "ko": "테라버스트",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "chilling_water",
+        "ko": "찬물끼얹기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "thrash",
+        "ko": "난동부리기",
+        "method": "egg",
+        "level": 0
+      },
+      {
+        "en": "fissure",
+        "ko": "땅가르기",
+        "method": "egg",
+        "level": 0
+      },
+      {
+        "en": "curse",
+        "ko": "저주",
+        "method": "egg",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "id": 978,
+    "ko": "싸리용",
+    "en": "tatsugiri",
+    "moves": [
+      {
+        "en": "helping_hand",
+        "ko": "도우미",
+        "method": "level-up",
+        "level": 12
+      },
+      {
+        "en": "water_pulse",
+        "ko": "물의파동",
+        "method": "level-up",
+        "level": 17
+      },
+      {
+        "en": "soak",
+        "ko": "물붓기",
+        "method": "level-up",
+        "level": 23
+      },
+      {
+        "en": "taunt",
+        "ko": "도발",
+        "method": "level-up",
+        "level": 28
+      },
+      {
+        "en": "memento",
+        "ko": "추억의선물",
+        "method": "level-up",
+        "level": 34
+      },
+      {
+        "en": "muddy_water",
+        "ko": "탁류",
+        "method": "level-up",
+        "level": 39
+      },
+      {
+        "en": "nasty_plot",
+        "ko": "나쁜음모",
+        "method": "level-up",
+        "level": 43
+      },
+      {
+        "en": "mirror_coat",
+        "ko": "미러코트",
+        "method": "level-up",
+        "level": 47
+      },
+      {
+        "en": "dragon_pulse",
+        "ko": "용의파동",
+        "method": "level-up",
+        "level": 52
+      },
+      {
+        "en": "hydro_pump",
+        "ko": "하이드로펌프",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "surf",
+        "ko": "파도타기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "hyper_beam",
+        "ko": "파괴광선",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "rest",
+        "ko": "잠자기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "substitute",
+        "ko": "대타출동",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "protect",
+        "ko": "방어",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "icy_wind",
+        "ko": "얼어붙은바람",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "outrage",
+        "ko": "역린",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "endure",
+        "ko": "버티기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "sleep_talk",
+        "ko": "잠꼬대",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "rain_dance",
+        "ko": "비바라기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "whirlpool",
+        "ko": "바다회오리",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "facade",
+        "ko": "객기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "dragon_dance",
+        "ko": "용의춤",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "giga_impact",
+        "ko": "기가임팩트",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "draco_meteor",
+        "ko": "용성군",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "lunge",
+        "ko": "덤벼들기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "tera_blast",
+        "ko": "테라버스트",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "chilling_water",
+        "ko": "찬물끼얹기",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "dragon_cheer",
+        "ko": "드래곤옐",
+        "method": "machine",
+        "level": 0
+      },
+      {
+        "en": "counter",
+        "ko": "카운터",
+        "method": "egg",
+        "level": 0
+      },
+      {
+        "en": "baton_pass",
+        "ko": "배턴터치",
+        "method": "egg",
+        "level": 0
+      },
+      {
+        "en": "rapid_spin",
+        "ko": "고속스핀",
+        "method": "egg",
         "level": 0
       }
     ]
